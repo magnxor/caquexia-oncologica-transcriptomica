@@ -1,0 +1,292 @@
+{
+  "sha256_verificacao": [
+    {
+      "dataset": "GSE133979",
+      "arquivo": "dados/raw/GSE133979/GSE133979_Rectus_Abdominis_Muscle_variance_stabilized_counts.txt.gz",
+      "bytes": 2356880,
+      "sha256_esperado": "0cad5a6c5b3f739617e4431ece1c2d3881e650ae5489fe6e1082e0012e3cf1f4",
+      "sha256_calculado": "0cad5a6c5b3f739617e4431ece1c2d3881e650ae5489fe6e1082e0012e3cf1f4",
+      "confere": true
+    },
+    {
+      "dataset": "GSE133979",
+      "arquivo": "dados/raw/GSE133979/GSE133979_Subcutaneous_adipose_variance_stabilized_counts.txt.gz",
+      "bytes": 2363687,
+      "sha256_esperado": "e1aaa2cd470dd712f2a61335d1e79353fc2fd51d6c2e03d11f8648726f232773",
+      "sha256_calculado": "e1aaa2cd470dd712f2a61335d1e79353fc2fd51d6c2e03d11f8648726f232773",
+      "confere": true
+    },
+    {
+      "dataset": "GSE133979",
+      "arquivo": "dados/raw/GSE133979/GSE133979_series_matrix.txt.gz",
+      "bytes": 5054,
+      "sha256_esperado": "0b0359dd3ae6183aef3a0213b5ab15f71e58aeabdf2fb92b7a93db96d26361a6",
+      "sha256_calculado": "0b0359dd3ae6183aef3a0213b5ab15f71e58aeabdf2fb92b7a93db96d26361a6",
+      "confere": true
+    },
+    {
+      "dataset": "GSE133979",
+      "arquivo": "dados/raw/GSE133979/GSE133979_family.soft.gz",
+      "bytes": 5844,
+      "sha256_esperado": "849fd304cdc32f4fae37b57ccf21a415064d886b5b889d21330b6bd85bbd6ceb",
+      "sha256_calculado": "849fd304cdc32f4fae37b57ccf21a415064d886b5b889d21330b6bd85bbd6ceb",
+      "confere": true
+    },
+    {
+      "dataset": "GSE131835",
+      "arquivo": "dados/raw/GSE131835/GSE131835_series_matrix.txt.gz",
+      "bytes": 4616084,
+      "sha256_esperado": "b9656c8cac110909047ad3305500ae8918e9131fdc3bc199c613e32b014fe4ce",
+      "sha256_calculado": "b9656c8cac110909047ad3305500ae8918e9131fdc3bc199c613e32b014fe4ce",
+      "confere": true
+    },
+    {
+      "dataset": "GSE131835",
+      "arquivo": "dados/raw/GSE131835/GSE131835_family.soft.gz",
+      "bytes": 7971120,
+      "sha256_esperado": "de6d7be3abfe7fde142435c9f5f587dc2a2f6fef02e4b8e1f8c93a8eea4cefae",
+      "sha256_calculado": "de6d7be3abfe7fde142435c9f5f587dc2a2f6fef02e4b8e1f8c93a8eea4cefae",
+      "confere": true
+    }
+  ],
+  "integridade_matrizes": [
+    {
+      "matriz": "GSE133979_musculo",
+      "n_genes_inicial": 14175,
+      "n_amostras": 34,
+      "n_na": 0,
+      "n_inf": 0,
+      "n_duplicatas_id": 0,
+      "n_variancia_zero_removidos": 0,
+      "n_genes_apos_filtro_var0": 14175,
+      "min": 3.656953206,
+      "p05": 4.124791614,
+      "mediana": 6.541467571,
+      "p95": 10.2684955735,
+      "max": 18.50051757
+    },
+    {
+      "matriz": "GSE133979_SAT",
+      "n_genes_inicial": 12908,
+      "n_amostras": 34,
+      "n_na": 0,
+      "n_inf": 0,
+      "n_duplicatas_id": 0,
+      "n_variancia_zero_removidos": 0,
+      "n_genes_apos_filtro_var0": 12908,
+      "min": 4.283328522,
+      "p05": 5.549673466,
+      "mediana": 7.869917807,
+      "p95": 11.052177062499997,
+      "max": 18.89566072
+    },
+    {
+      "matriz": "GSE131835_VAT_SAT",
+      "n_genes_inicial": 17710,
+      "n_amostras": 48,
+      "n_na": 0,
+      "n_inf": 0,
+      "n_duplicatas_id": 0,
+      "n_variancia_zero_removidos": 0,
+      "n_genes_apos_filtro_var0": 17710,
+      "min": -1.292607757,
+      "p05": -0.25090591209999996,
+      "mediana": 0.262095523,
+      "p95": 1.7097309242499996,
+      "max": 5.766753916
+    }
+  ],
+  "pca_var_explicada": {
+    "GSE133979_musculo": [
+      0.1961,
+      0.144,
+      0.0701,
+      0.0554,
+      0.0519
+    ],
+    "GSE133979_SAT": [
+      0.2068,
+      0.1222,
+      0.1017,
+      0.0757,
+      0.0611
+    ],
+    "GSE131835_VAT_SAT": [
+      0.323,
+      0.1545,
+      0.0986,
+      0.0517,
+      0.0462
+    ]
+  },
+  "gse131835_clustering_deposito_2clusters": {
+    "1": {
+      "SAT": 24,
+      "VAT": 23
+    },
+    "2": {
+      "SAT": 0,
+      "VAT": 1
+    }
+  },
+  "gse131835_distancias_outliers_descritivas": [
+    {
+      "gsm": "GSM3821249",
+      "title": "VIS_CWS_1",
+      "donor_id": "D_CWS_03",
+      "deposito": "VAT",
+      "flag": "peso_88_115",
+      "dist_centroide_CWS_PC1_5": 4.45,
+      "mediana_dist_CWS": 6.143,
+      "max_dist_CWS": 19.375
+    },
+    {
+      "gsm": "GSM3821251",
+      "title": "VIS_CWS_2",
+      "donor_id": "D_CWS_06",
+      "deposito": "VAT",
+      "flag": "perfil_ambiguo",
+      "dist_centroide_CWS_PC1_5": 5.191,
+      "mediana_dist_CWS": 6.143,
+      "max_dist_CWS": 19.375
+    },
+    {
+      "gsm": "GSM3821284",
+      "title": "VIS_CWS_6",
+      "donor_id": "D_CWS_06",
+      "deposito": "VAT",
+      "flag": "perfil_ambiguo",
+      "dist_centroide_CWS_PC1_5": 7.053,
+      "mediana_dist_CWS": 6.143,
+      "max_dist_CWS": 19.375
+    },
+    {
+      "gsm": "GSM3821258",
+      "title": "SC_CWS_1",
+      "donor_id": "D_CWS_03",
+      "deposito": "SAT",
+      "flag": "peso_88_115",
+      "dist_centroide_CWS_PC1_5": 4.303,
+      "mediana_dist_CWS": 7.47,
+      "max_dist_CWS": 13.915
+    },
+    {
+      "gsm": "GSM3821268",
+      "title": "SC_CWS_5",
+      "donor_id": "D_CWS_06",
+      "deposito": "SAT",
+      "flag": "perfil_ambiguo",
+      "dist_centroide_CWS_PC1_5": 7.45,
+      "mediana_dist_CWS": 7.47,
+      "max_dist_CWS": 13.915
+    },
+    {
+      "gsm": "GSM3821311",
+      "title": "SC_CWS_8",
+      "donor_id": "D_CWS_06",
+      "deposito": "SAT",
+      "flag": "perfil_ambiguo",
+      "dist_centroide_CWS_PC1_5": 10.304,
+      "mediana_dist_CWS": 7.47,
+      "max_dist_CWS": 13.915
+    }
+  ],
+  "associacoes_significativas_q005": [
+    {
+      "matriz": "GSE133979_musculo",
+      "pc": "PC2",
+      "covariavel": "grupo",
+      "estatistica": 6.9279503105590265,
+      "p": 0.008485888647688023,
+      "q_bh": 0.028286295492293414
+    },
+    {
+      "matriz": "GSE133979_musculo",
+      "pc": "PC2",
+      "covariavel": "sexo",
+      "estatistica": 12.464162135442422,
+      "p": 0.00041483455553660044,
+      "q_bh": 0.004148345555366004
+    },
+    {
+      "matriz": "GSE133979_musculo",
+      "pc": "PC3",
+      "covariavel": "sexo",
+      "estatistica": 9.716559565002484,
+      "p": 0.0018261504844021214,
+      "q_bh": 0.009130752422010608
+    },
+    {
+      "matriz": "GSE133979_SAT",
+      "pc": "PC2",
+      "covariavel": "grupo",
+      "estatistica": 7.822857142857146,
+      "p": 0.005158957570721308,
+      "q_bh": 0.025794787853606543
+    },
+    {
+      "matriz": "GSE133979_SAT",
+      "pc": "PC4",
+      "covariavel": "sexo",
+      "estatistica": 21.461492832427098,
+      "p": 3.6100577162003096e-06,
+      "q_bh": 3.6100577162003096e-05
+    },
+    {
+      "matriz": "GSE133979_SAT",
+      "pc": "PC5",
+      "covariavel": "sexo",
+      "estatistica": 6.235788433020275,
+      "p": 0.01251938433141159,
+      "q_bh": 0.0417312811047053
+    },
+    {
+      "matriz": "GSE131835_VAT_SAT",
+      "pc": "PC1",
+      "covariavel": "deposito",
+      "estatistica": 20.020833333333343,
+      "p": 7.660302094057383e-06,
+      "q_bh": 0.00026811057329200844
+    },
+    {
+      "matriz": "GSE131835_VAT_SAT",
+      "pc": "PC2",
+      "covariavel": "deposito",
+      "estatistica": 14.394557823129247,
+      "p": 0.00014823008323714651,
+      "q_bh": 0.002114952902179897
+    },
+    {
+      "matriz": "GSE131835_VAT_SAT",
+      "pc": "PC2",
+      "covariavel": "imc",
+      "estatistica": -0.3836815875123768,
+      "p": 0.007101618928152099,
+      "q_bh": 0.04142611041422058
+    },
+    {
+      "matriz": "GSE131835_VAT_SAT",
+      "pc": "PC3",
+      "covariavel": "age",
+      "estatistica": -0.38856318112034866,
+      "p": 0.006348095949466195,
+      "q_bh": 0.04142611041422058
+    },
+    {
+      "matriz": "GSE131835_VAT_SAT",
+      "pc": "PC3",
+      "covariavel": "imc",
+      "estatistica": 0.5148167074691766,
+      "p": 0.00018128167732970547,
+      "q_bh": 0.002114952902179897
+    },
+    {
+      "matriz": "GSE131835_VAT_SAT",
+      "pc": "PC4",
+      "covariavel": "weight loss %",
+      "estatistica": -0.7768407644763708,
+      "p": 0.00040011310253580966,
+      "q_bh": 0.0035009896471883345
+    }
+  ]
+}

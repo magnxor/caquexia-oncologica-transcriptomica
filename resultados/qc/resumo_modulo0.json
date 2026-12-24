@@ -1,0 +1,144 @@
+{
+  "GSE133979": {
+    "c017_renamed_to_c017_adipose": true,
+    "mus_shape": [
+      14175,
+      34
+    ],
+    "sat_shape": [
+      12908,
+      34
+    ],
+    "n_paired_donors": 33,
+    "only_muscle_donors": [
+      "C001"
+    ],
+    "only_sat_donors": [
+      "S021"
+    ],
+    "mus_groups": {
+      "PDAC": 23,
+      "CONTROLE": 11
+    },
+    "sat_groups": {
+      "PDAC": 24,
+      "CONTROLE": 10
+    },
+    "mus_sex_by_group": {
+      "F": {
+        "CONTROLE": 6,
+        "PDAC": 11
+      },
+      "M": {
+        "CONTROLE": 5,
+        "PDAC": 12
+      }
+    },
+    "sat_sex_by_group": {
+      "F": {
+        "CONTROLE": 5,
+        "PDAC": 12
+      },
+      "M": {
+        "CONTROLE": 5,
+        "PDAC": 12
+      }
+    },
+    "age_available": false
+  },
+  "GSE131835": {
+    "raw_group_labels": {
+      "CWS": 16,
+      "CWL": 16,
+      "CONTROL": 15,
+      "CONTROl": 1
+    },
+    "normalized_group_labels": {
+      "CWS": 16,
+      "CWL": 16,
+      "CONTROL": 16
+    },
+    "n_arrays": 48,
+    "n_donor_profiles": 23,
+    "ambiguous_donor_id": "D_CWS_06",
+    "ambiguous_gsms": [
+      {
+        "gsm": "GSM3821251",
+        "title": "VIS_CWS_2",
+        "deposito": "VAT"
+      },
+      {
+        "gsm": "GSM3821268",
+        "title": "SC_CWS_5",
+        "deposito": "SAT"
+      },
+      {
+        "gsm": "GSM3821284",
+        "title": "VIS_CWS_6",
+        "deposito": "VAT"
+      },
+      {
+        "gsm": "GSM3821311",
+        "title": "SC_CWS_8",
+        "deposito": "SAT"
+      }
+    ],
+    "divergent_weight_donor_ids": [
+      "D_CWS_03"
+    ],
+    "divergent_weight_rows": [
+      {
+        "gsm": "GSM3821249",
+        "title": "VIS_CWS_1",
+        "deposito": "VAT",
+        "weight(kg)": 88.0
+      },
+      {
+        "gsm": "GSM3821258",
+        "title": "SC_CWS_1",
+        "deposito": "SAT",
+        "weight(kg)": 115.0
+      }
+    ],
+    "donor_counts_by_group": {
+      "CONTROL": 8,
+      "CWL": 8,
+      "CWS": 7
+    },
+    "donor_age_range_by_group": {
+      "CONTROL": [
+        41.0,
+        60.0,
+        51.0
+      ],
+      "CWL": [
+        56.0,
+        81.0,
+        70.0
+      ],
+      "CWS": [
+        51.0,
+        65.0,
+        58.0
+      ]
+    },
+    "donor_sex_by_group": {
+      "F": {
+        "CONTROL": 4,
+        "CWL": 3,
+        "CWS": 2
+      },
+      "M": {
+        "CONTROL": 4,
+        "CWL": 5,
+        "CWS": 5
+      }
+    },
+    "mapping_source": "dados/referencia/harmonizacao_ensembl116.tsv.gz",
+    "n_probes_total": 17710,
+    "n_probes_mapped_hgnc": 17583,
+    "n_probes_unmapped_kept_ensg": 127,
+    "mapping_rate_pct": 99.28,
+    "n_duplicate_hgnc_resolved_by_iqr": 0
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "n_paineis_nao_avaliaveis": [
+    {
+      "matriz": "GSE133979_musculo",
+      "codigo": "S10_gdf15_gfral",
+      "assinatura": "GDF15-GFRAL",
+      "n_presentes": 2,
+      "n_total": 3
+    },
+    {
+      "matriz": "GSE133979_SAT",
+      "codigo": "S10_gdf15_gfral",
+      "assinatura": "GDF15-GFRAL",
+      "n_presentes": 2,
+      "n_total": 3
+    },
+    {
+      "matriz": "GSE133979_SAT",
+      "codigo": "S11_inervacao_jnm",
+      "assinatura": "Inervacao / JNM / denervacao",
+      "n_presentes": 2,
+      "n_total": 8
+    },
+    {
+      "matriz": "GSE133979_musculo",
+      "codigo": "S13_celulas_b_ig",
+      "assinatura": "Celulas B / plasmocitos / imunoglobulinas",
+      "n_presentes": 2,
+      "n_total": 6
+    }
+  ],
+  "vias_p_mw_lt_005": [
+    {
+      "contraste_id": "GSE133979_musculo|PDAC_vs_CONTROLE",
+      "codigo": "S03_activina_smad_bmp",
+      "assinatura": "Activina/miostatina-SMAD2/3 vs BMP-SMAD1/5/8",
+      "diff_mean": 0.3252388586943128,
+      "p_mw": 0.015114212192566744,
+      "p_perm": 0.011988011988011988,
+      "q_mw_bh": 0.22128848566624906,
+      "p_cov": 0.012387329546625716,
+      "p_S4_infiltrado": 0.0061916624700850235
+    },
+    {
+      "contraste_id": "GSE133979_SAT|PDAC_vs_CONTROLE",
+      "codigo": "S09_citocinas_quimiocinas",
+      "assinatura": "Citocinas / quimiocinas",
+      "diff_mean": -0.5377543509835881,
+      "p_mw": 0.01639173967898141,
+      "p_perm": 0.053946053946053944,
+      "q_mw_bh": 0.22128848566624906,
+      "p_cov": 0.05070556011290197,
+      "p_S4_infiltrado": 0.10960606501591612
+    },
+    {
+      "contraste_id": "GSE131835_VAT|CWL_vs_CWS",
+      "codigo": "S09_citocinas_quimiocinas",
+      "assinatura": "Citocinas / quimiocinas",
+      "diff_mean": 0.6772697973483364,
+      "p_mw": 0.0021756021756021756,
+      "p_perm": 0.001998001998001998,
+      "q_mw_bh": 0.07832167832167833,
+      "p_cov": 0.023151485260961554,
+      "p_S4_infiltrado": 0.007479584981497765
+    },
+    {
+      "contraste_id": "GSE131835_VAT|CWL_vs_CONTROL",
+      "codigo": "S05_lipolise",
+      "assinatura": "Lipolise",
+      "diff_mean": -1.4944214801531142,
+      "p_mw": 0.0001554001554001554,
+      "p_perm": 0.000999000999000999,
+      "q_mw_bh": 0.016783216783216783,
+      "p_cov": 0.010814412832192696,
+      "p_S4_infiltrado": 0.0007410764436711914
+    },
+    {
+      "contraste_id": "GSE131835_VAT|CWL_vs_CONTROL",
+      "codigo": "S06_beta_adrenergico",
+      "assinatura": "Beta-adrenergico / simpatico",
+      "diff_mean": -0.7034086698328147,
+      "p_mw": 0.04988344988344988,
+      "p_perm": 0.029970029970029972,
+      "q_mw_bh": 0.4126790242418624,
+      "p_cov": 0.4349146572549131,
+      "p_S4_infiltrado": 0.19134586393255662
+    },
+    {
+      "contraste_id": "GSE131835_VAT|CWL_vs_CONTROL",
+      "codigo": "S07_browning_termogenese",
+      "assinatura": "Browning / termogenese",
+      "diff_mean": -0.7303072401194779,
+      "p_mw": 0.010411810411810413,
+      "p_perm": 0.01098901098901099,
+      "q_mw_bh": 0.18741258741258743,
+      "p_cov": 0.06973420890427445,
+      "p_S4_infiltrado": 0.24537880276979612
+    },
+    {
+      "contraste_id": "GSE131835_VAT|CWL_vs_CONTROL",
+      "codigo": "S11_inervacao_jnm",
+      "assinatura": "Inervacao / JNM / denervacao",
+      "diff_mean": 0.5560181902532962,
+      "p_mw": 0.010411810411810413,
+      "p_perm": 0.028971028971028972,
+      "q_mw_bh": 0.18741258741258743,
+      "p_cov": 0.06468302370963894,
+      "p_S4_infiltrado": 0.07274759556980183
+    },
+    {
+      "contraste_id": "GSE131835_VAT|CWL_vs_CONTROL",
+      "codigo": "S12_infiltrado_imune",
+      "assinatura": "Infiltrado imune",
+      "diff_mean": 1.0017031058900754,
+      "p_mw": 0.037917637917637914,
+      "p_perm": 0.02197802197802198,
+      "q_mw_bh": 0.37228226319135405,
+      "p_cov": 0.11816439896189758,
+      "p_S4_infiltrado": NaN
+    },
+    {
+      "contraste_id": "GSE131835_VAT|CWS_vs_CONTROL",
+      "codigo": "S05_lipolise",
+      "assinatura": "Lipolise",
+      "diff_mean": -1.2340120557790937,
+      "p_mw": 0.0003108003108003108,
+      "p_perm": 0.000999000999000999,
+      "q_mw_bh": 0.016783216783216783,
+      "p_cov": 2.2276737907265664e-05,
+      "p_S4_infiltrado": 1.3907531454173266e-06
+    },
+    {
+      "contraste_id": "GSE131835_VAT|CWS_vs_CONTROL",
+      "codigo": "S06_beta_adrenergico",
+      "assinatura": "Beta-adrenergico / simpatico",
+      "diff_mean": -0.9906458855457763,
+      "p_mw": 0.005905205905205905,
+      "p_perm": 0.012987012987012988,
+      "q_mw_bh": 0.15944055944055943,
+      "p_cov": 0.06719420984501213,
+      "p_S4_infiltrado": 0.019782592167184292
+    },
+    {
+      "contraste_id": "GSE131835_VAT|CWS_vs_CONTROL",
+      "codigo": "S07_browning_termogenese",
+      "assinatura": "Browning / termogenese",
+      "diff_mean": -0.6796001340549125,
+      "p_mw": 0.028904428904428903,
+      "p_perm": 0.01998001998001998,
+      "q_mw_bh": 0.31216783216783217,
+      "p_cov": 0.10921920930777079,
+      "p_S4_infiltrado": 0.21164046536712747
+    },
+    {
+      "contraste_id": "GSE131835_VAT|CWS_vs_CONTROL",
+      "codigo": "S09_citocinas_quimiocinas",
+      "assinatura": "Citocinas / quimiocinas",
+      "diff_mean": -0.5726998254016047,
+      "p_mw": 0.020512820512820513,
+      "p_perm": 0.02197802197802198,
+      "q_mw_bh": 0.24615384615384617,
+      "p_cov": 0.03724310416879526,
+      "p_S4_infiltrado": 0.0017591883143797586
+    }
+  ],
+  "vat_vs_sat_significativas_q005": [
+    {
+      "codigo": "S03_activina_smad_bmp",
+      "assinatura": "Activina/miostatina-SMAD2/3 vs BMP-SMAD1/5/8",
+      "diff_VAT_minus_SAT_mean": -0.30787568049334785,
+      "p_wilcoxon": 0.0016598701477050781,
+      "q_wilcoxon": 0.0038730303446451826
+    },
+    {
+      "codigo": "S04_jak_stat3_nfkb",
+      "assinatura": "Inflamacao JAK-STAT3 / NF-kB",
+      "diff_VAT_minus_SAT_mean": 0.42343281685903106,
+      "p_wilcoxon": 0.01787281036376953,
+      "q_wilcoxon": 0.03127741813659668
+    },
+    {
+      "codigo": "S05_lipolise",
+      "assinatura": "Lipolise",
+      "diff_VAT_minus_SAT_mean": -0.6853642152981428,
+      "p_wilcoxon": 0.0014584064483642578,
+      "q_wilcoxon": 0.0038730303446451826
+    },
+    {
+      "codigo": "S07_browning_termogenese",
+      "assinatura": "Browning / termogenese",
+      "diff_VAT_minus_SAT_mean": 0.5268401208465451,
+      "p_wilcoxon": 0.00034928321838378906,
+      "q_wilcoxon": 0.0016299883524576824
+    },
+    {
+      "codigo": "S08_mediadores_pro_lipoliticos",
+      "assinatura": "Mediadores pro-lipoliticos",
+      "diff_VAT_minus_SAT_mean": 0.4382505524467014,
+      "p_wilcoxon": 0.003874063491821289,
+      "q_wilcoxon": 0.007748126983642578
+    },
+    {
+      "codigo": "S09_citocinas_quimiocinas",
+      "assinatura": "Citocinas / quimiocinas",
+      "diff_VAT_minus_SAT_mean": 0.3423864020365885,
+      "p_wilcoxon": 0.0012786388397216797,
+      "q_wilcoxon": 0.0038730303446451826
+    },
+    {
+      "codigo": "S12_infiltrado_imune",
+      "assinatura": "Infiltrado imune",
+      "diff_VAT_minus_SAT_mean": 0.9019093863981105,
+      "p_wilcoxon": 4.935264587402344e-05,
+      "q_wilcoxon": 0.00034546852111816406
+    },
+    {
+      "codigo": "S14_complemento",
+      "assinatura": "Complemento",
+      "diff_VAT_minus_SAT_mean": 1.0334411469980191,
+      "p_wilcoxon": 4.76837158203125e-07,
+      "q_wilcoxon": 6.67572021484375e-06
+    }
+  ],
+  "interacao_deposito_p005": []
+}

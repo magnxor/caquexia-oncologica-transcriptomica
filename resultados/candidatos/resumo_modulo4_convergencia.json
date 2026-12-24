@@ -1,0 +1,334 @@
+{
+  "H1": {
+    "veredito": "SUPORTE_EXPLORATORIO_H1",
+    "controle_positivo_VAT_vs_SAT_aprovado": true,
+    "n_genes_detectaveis_q010_ef05_SAT_CWL_vs_CWS": 0,
+    "n_genes_detectaveis_q010_ef05_VAT_CWL_vs_CWS": 0,
+    "n_assinaturas_nominais_p005_CWL_vs_CWS": 1,
+    "assinaturas_suporte_H1": [
+      {
+        "deposito": "VAT",
+        "codigo": "S09_citocinas_quimiocinas",
+        "assinatura": "Citocinas / quimiocinas",
+        "diff_CWL_vs_CWS": 0.6772697973483364,
+        "p_mw": 0.0021756021756021756,
+        "p_perm": 0.001998001998001998,
+        "p_S1": 0.002664002664002664,
+        "p_S2": 0.004662004662004662,
+        "p_cov_idade_sexo": 0.023151485260961554,
+        "p_S4_infiltrado": 0.007479584981497765
+      }
+    ],
+    "assinaturas_suporte_H1_R1_CWS_vs_CONTROL": [
+      {
+        "deposito": "VAT",
+        "codigo": "S05_lipolise",
+        "assinatura": "Lipolise",
+        "diff_CWS_vs_CONTROL": -1.2340120557790937,
+        "p_mw_CWS_vs_CONTROL": 0.0003108003108003108,
+        "diff_CWL_vs_CONTROL": -1.4944214801531142,
+        "p_mw_CWL_vs_CONTROL": 0.0001554001554001554
+      },
+      {
+        "deposito": "VAT",
+        "codigo": "S06_beta_adrenergico",
+        "assinatura": "Beta-adrenergico / simpatico",
+        "diff_CWS_vs_CONTROL": -0.9906458855457763,
+        "p_mw_CWS_vs_CONTROL": 0.005905205905205905,
+        "diff_CWL_vs_CONTROL": -0.7034086698328147,
+        "p_mw_CWL_vs_CONTROL": 0.04988344988344988
+      },
+      {
+        "deposito": "VAT",
+        "codigo": "S07_browning_termogenese",
+        "assinatura": "Browning / termogenese",
+        "diff_CWS_vs_CONTROL": -0.6796001340549125,
+        "p_mw_CWS_vs_CONTROL": 0.028904428904428903,
+        "diff_CWL_vs_CONTROL": -0.7303072401194779,
+        "p_mw_CWL_vs_CONTROL": 0.010411810411810413
+      }
+    ],
+    "interacoes_deposito_p005": []
+  },
+  "H2": {
+    "veredito": "REFUTACAO_EXPLORATORIA_H2",
+    "n_genes_compartilhados": 12653,
+    "rho_spearman_t_mod": 0.12081012329037616,
+    "p_assintotico_t_mod": 2.379103757621397e-42,
+    "p_perm_doador_1000x": 0.7912087912087912,
+    "rho_t_mod_ajustado_sexo": 0.11927546744323847,
+    "p_t_mod_ajustado_sexo": 2.5637898270405794e-41,
+    "n_assinaturas_neuroimunes_concordantes": 0,
+    "assinaturas_neuroimunes_concordantes": [],
+    "alguma_neuroimune_correlacionada_em_PDAC": true,
+    "correlacoes_pareadas_neuroimunes": [
+      {
+        "codigo": "S04_jak_stat3_nfkb",
+        "eh_neuroimune_H2": true,
+        "n_pareados_todos": 33,
+        "rho_todos": 0.5621657754010696,
+        "p_todos": 0.000662102727328623,
+        "n_pareados_PDAC": 23,
+        "rho_PDAC": 0.5731225296442688,
+        "p_PDAC": 0.004254147239571482,
+        "p_perm_PDAC": 0.004995004995004995
+      },
+      {
+        "codigo": "S09_citocinas_quimiocinas",
+        "eh_neuroimune_H2": true,
+        "n_pareados_todos": 33,
+        "rho_todos": 0.6300133689839572,
+        "p_todos": 8.532223701033983e-05,
+        "n_pareados_PDAC": 23,
+        "rho_PDAC": 0.7094861660079053,
+        "p_PDAC": 0.00014995991568994953,
+        "p_perm_PDAC": 0.000999000999000999
+      },
+      {
+        "codigo": "S12_infiltrado_imune",
+        "eh_neuroimune_H2": true,
+        "n_pareados_todos": 33,
+        "rho_todos": 0.18482620320855617,
+        "p_todos": 0.3031452156624843,
+        "n_pareados_PDAC": 23,
+        "rho_PDAC": 0.2272727272727273,
+        "p_PDAC": 0.29699219432941915,
+        "p_perm_PDAC": 0.2967032967032967
+      },
+      {
+        "codigo": "S14_complemento",
+        "eh_neuroimune_H2": true,
+        "n_pareados_todos": 33,
+        "rho_todos": 0.35695187165775405,
+        "p_todos": 0.04143040936351927,
+        "n_pareados_PDAC": 23,
+        "rho_PDAC": 0.43478260869565216,
+        "p_PDAC": 0.03814605716443823,
+        "p_perm_PDAC": 0.04695304695304695
+      }
+    ]
+  },
+  "H3": {
+    "veredito": "REFUTACAO_EXPLORATORIA_H3",
+    "n_genes_comuns_SAT": 10246,
+    "rho_CWL_vs_CWS": 0.08580645629044849,
+    "p_assintotico_CWL_vs_CWS": 3.3031940678651953e-18,
+    "p_perm_1000x_CWL_vs_CWS": 0.37462537462537465,
+    "rho_rival_CWS_vs_CONTROL": -0.035043809813991314,
+    "p_assintotico_rival_CWS_vs_CONTROL": 0.00038834530431649936,
+    "p_perm_1000x_rival_CWS_vs_CONTROL": 0.6953046953046953,
+    "diff_rho_main_minus_rival": 0.1208502661044398,
+    "p_perm_diff_main_minus_rival": 0.4405594405594406,
+    "rho_aux_CWL_vs_CONTROL": 0.05738521723386933,
+    "p_assintotico_CWL_vs_CONTROL": 6.145182928542073e-09,
+    "n_genes_q010_qualquer_estudo": 3372,
+    "prop_concordancia_sinal_q010": 0.5548635824436536,
+    "sensibilidades": {
+      "GSE131835_VAT_CWL_vs_CWS": {
+        "rho": 0.0697649029773777,
+        "p": 1.5545638212028973e-12
+      },
+      "S1_sem_perfil_ambiguo": {
+        "rho": 0.08167454385755972,
+        "p": 1.2304007944900335e-16
+      },
+      "S2_sem_doador_peso88_115": {
+        "rho": 0.06738553396451744,
+        "p": 8.618870712644865e-12
+      },
+      "GSE133979_ajustado_sexo": {
+        "rho": 0.08648885788634501,
+        "p": 1.786832683720734e-18
+      },
+      "ablacao_sem_infiltrado_imune": {
+        "rho": 0.0859413827082684,
+        "p": 2.9707051657902736e-18
+      }
+    },
+    "n_candidatos_tabela": 274,
+    "n_candidatos_convergentes_SAT": 936,
+    "n_candidatos_no_painel_assinaturas": 2,
+    "genes_descritivos_assinaturas": [
+      {
+        "gene": "PNPLA2",
+        "GSE133979_SAT_ef": -0.0176,
+        "GSE133979_SAT_p": 0.8935232284469843,
+        "GSE133979_SAT_q": 0.9389502662591981,
+        "GSE131835_SAT_CWL_CWS_ef": -0.1268,
+        "GSE131835_SAT_CWL_CWS_p": 0.3370524110448776,
+        "GSE131835_SAT_CWL_CWS_q": 0.9167284144222797,
+        "GSE131835_SAT_CWS_CTRL_ef": 0.077,
+        "GSE131835_SAT_CWS_CTRL_p": 0.5572718912056341,
+        "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+        "GSE131835_VAT_CWL_CWS_ef": -0.1937,
+        "GSE131835_VAT_CWL_CWS_p": 0.08798765957813903,
+        "GSE131835_VAT_CWL_CWS_q": 0.7522067613708016
+      },
+      {
+        "gene": "LIPE",
+        "GSE133979_SAT_ef": -0.2294,
+        "GSE133979_SAT_p": 0.20785452020153583,
+        "GSE133979_SAT_q": 0.3558809055261208,
+        "GSE131835_SAT_CWL_CWS_ef": -0.1496,
+        "GSE131835_SAT_CWL_CWS_p": 0.18339904108625688,
+        "GSE131835_SAT_CWL_CWS_q": 0.892740051161396,
+        "GSE131835_SAT_CWS_CTRL_ef": 0.1244,
+        "GSE131835_SAT_CWS_CTRL_p": 0.26632674784730265,
+        "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+        "GSE131835_VAT_CWL_CWS_ef": -0.2113,
+        "GSE131835_VAT_CWL_CWS_p": 0.058725114009387396,
+        "GSE131835_VAT_CWL_CWS_q": 0.7485134180653986
+      },
+      {
+        "gene": "MGLL",
+        "GSE133979_SAT_ef": -0.2867,
+        "GSE133979_SAT_p": 0.1227838629502364,
+        "GSE133979_SAT_q": 0.250439110801706,
+        "GSE131835_SAT_CWL_CWS_ef": -0.0251,
+        "GSE131835_SAT_CWL_CWS_p": 0.8159661859884927,
+        "GSE131835_SAT_CWL_CWS_q": 0.9874302766764,
+        "GSE131835_SAT_CWS_CTRL_ef": -0.0216,
+        "GSE131835_SAT_CWS_CTRL_p": 0.8414483940154227,
+        "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+        "GSE131835_VAT_CWL_CWS_ef": -0.1081,
+        "GSE131835_VAT_CWL_CWS_p": 0.3697537362103964,
+        "GSE131835_VAT_CWL_CWS_q": 0.860825179549075
+      },
+      {
+        "gene": "ABHD5",
+        "GSE133979_SAT_ef": 0.281,
+        "GSE133979_SAT_p": 0.23439544043913105,
+        "GSE133979_SAT_q": 0.3867045430966646,
+        "GSE131835_SAT_CWL_CWS_ef": 0.0672,
+        "GSE131835_SAT_CWL_CWS_p": 0.5389825078523102,
+        "GSE131835_SAT_CWL_CWS_q": 0.9517121480730717,
+        "GSE131835_SAT_CWS_CTRL_ef": 0.0694,
+        "GSE131835_SAT_CWS_CTRL_p": 0.5259899604440632,
+        "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+        "GSE131835_VAT_CWL_CWS_ef": 0.1048,
+        "GSE131835_VAT_CWL_CWS_p": 0.29807835324660725,
+        "GSE131835_VAT_CWL_CWS_q": 0.8377983869223004
+      },
+      {
+        "gene": "PLIN1",
+        "GSE133979_SAT_ef": -0.0298,
+        "GSE133979_SAT_p": 0.8495344162965472,
+        "GSE133979_SAT_q": 0.9096466400295173,
+        "GSE131835_SAT_CWL_CWS_ef": -0.1001,
+        "GSE131835_SAT_CWL_CWS_p": 0.2171843152802877,
+        "GSE131835_SAT_CWL_CWS_q": 0.8975381590847641,
+        "GSE131835_SAT_CWS_CTRL_ef": 0.0151,
+        "GSE131835_SAT_CWS_CTRL_p": 0.8498493273981647,
+        "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+        "GSE131835_VAT_CWL_CWS_ef": -0.0776,
+        "GSE131835_VAT_CWL_CWS_p": 0.48385564348121585,
+        "GSE131835_VAT_CWL_CWS_q": 0.8957469101113097
+      },
+      {
+        "gene": "CCL2",
+        "GSE133979_SAT_ef": -0.4159,
+        "GSE133979_SAT_p": 0.24043217515942353,
+        "GSE133979_SAT_q": 0.39414509994384545,
+        "GSE131835_SAT_CWL_CWS_ef": 0.1093,
+        "GSE131835_SAT_CWL_CWS_p": 0.6413933567775448,
+        "GSE131835_SAT_CWL_CWS_q": 0.969021596573825,
+        "GSE131835_SAT_CWS_CTRL_ef": 0.2486,
+        "GSE131835_SAT_CWS_CTRL_p": 0.29383435126818547,
+        "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+        "GSE131835_VAT_CWL_CWS_ef": 0.5825,
+        "GSE131835_VAT_CWL_CWS_p": 0.009942158877622896,
+        "GSE131835_VAT_CWL_CWS_q": 0.7359392060183665
+      },
+      {
+        "gene": "CD68",
+        "GSE133979_SAT_ef": -0.5919,
+        "GSE133979_SAT_p": 0.03203079927560492,
+        "GSE133979_SAT_q": 0.09816086349703426,
+        "GSE131835_SAT_CWL_CWS_ef": NaN,
+        "GSE131835_SAT_CWL_CWS_p": NaN,
+        "GSE131835_SAT_CWL_CWS_q": NaN,
+        "GSE131835_SAT_CWS_CTRL_ef": NaN,
+        "GSE131835_SAT_CWS_CTRL_p": NaN,
+        "GSE131835_SAT_CWS_CTRL_q": NaN,
+        "GSE131835_VAT_CWL_CWS_ef": NaN,
+        "GSE131835_VAT_CWL_CWS_p": NaN,
+        "GSE131835_VAT_CWL_CWS_q": NaN
+      },
+      {
+        "gene": "PPP1R8",
+        "GSE133979_SAT_ef": 0.1621,
+        "GSE133979_SAT_p": 0.05598636579517455,
+        "GSE133979_SAT_q": 0.1443611685345811,
+        "GSE131835_SAT_CWL_CWS_ef": -0.0053,
+        "GSE131835_SAT_CWL_CWS_p": 0.9161892518676986,
+        "GSE131835_SAT_CWL_CWS_q": 0.9945378906000928,
+        "GSE131835_SAT_CWS_CTRL_ef": -0.0377,
+        "GSE131835_SAT_CWS_CTRL_p": 0.4585292764962851,
+        "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+        "GSE131835_VAT_CWL_CWS_ef": 0.1131,
+        "GSE131835_VAT_CWL_CWS_p": 0.05355317262193181,
+        "GSE131835_VAT_CWL_CWS_q": 0.7359392060183665
+      },
+      {
+        "gene": "AEN",
+        "GSE133979_SAT_ef": -0.1797,
+        "GSE133979_SAT_p": 0.3030030196076957,
+        "GSE133979_SAT_q": 0.4620393357467379,
+        "GSE131835_SAT_CWL_CWS_ef": -0.0947,
+        "GSE131835_SAT_CWL_CWS_p": 0.17628143834592286,
+        "GSE131835_SAT_CWL_CWS_q": 0.8881105332642001,
+        "GSE131835_SAT_CWS_CTRL_ef": 0.0453,
+        "GSE131835_SAT_CWS_CTRL_p": 0.5115601459034761,
+        "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+        "GSE131835_VAT_CWL_CWS_ef": -0.0133,
+        "GSE131835_VAT_CWL_CWS_p": 0.7569992802981873,
+        "GSE131835_VAT_CWL_CWS_q": 0.9576375844468183
+      },
+      {
+        "gene": "IL15",
+        "GSE133979_SAT_ef": -0.0204,
+        "GSE133979_SAT_p": 0.8816031510447964,
+        "GSE133979_SAT_q": 0.931238418468595,
+        "GSE131835_SAT_CWL_CWS_ef": 0.0611,
+        "GSE131835_SAT_CWL_CWS_p": 0.22917554256334807,
+        "GSE131835_SAT_CWL_CWS_q": 0.8975381590847641,
+        "GSE131835_SAT_CWS_CTRL_ef": -0.0027,
+        "GSE131835_SAT_CWS_CTRL_p": 0.9576037532333468,
+        "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+        "GSE131835_VAT_CWL_CWS_ef": 0.0375,
+        "GSE131835_VAT_CWL_CWS_p": 0.42910345480746964,
+        "GSE131835_VAT_CWL_CWS_q": 0.8769042524072063
+      },
+      {
+        "gene": "PTH1R",
+        "GSE133979_SAT_ef": -0.2253,
+        "GSE133979_SAT_p": 0.04626950619807832,
+        "GSE133979_SAT_q": 0.12616112927857942,
+        "GSE131835_SAT_CWL_CWS_ef": -0.0019,
+        "GSE131835_SAT_CWL_CWS_p": 0.9829093493477619,
+        "GSE131835_SAT_CWL_CWS_q": 0.9999923834988446,
+        "GSE131835_SAT_CWS_CTRL_ef": -0.0169,
+        "GSE131835_SAT_CWS_CTRL_p": 0.8506465246158982,
+        "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+        "GSE131835_VAT_CWL_CWS_ef": 0.0074,
+        "GSE131835_VAT_CWL_CWS_p": 0.9218697733077462,
+        "GSE131835_VAT_CWL_CWS_q": 0.9890008081150956
+      },
+      {
+        "gene": "LPL",
+        "GSE133979_SAT_ef": -0.106,
+        "GSE133979_SAT_p": 0.5315429569037327,
+        "GSE133979_SAT_q": 0.6743814121990742,
+        "GSE131835_SAT_CWL_CWS_ef": -0.1414,
+        "GSE131835_SAT_CWL_CWS_p": 0.23237755680686728,
+        "GSE131835_SAT_CWL_CWS_q": 0.8975381590847641,
+        "GSE131835_SAT_CWS_CTRL_ef": 0.2242,
+        "GSE131835_SAT_CWS_CTRL_p": 0.06362661532376905,
+        "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+        "GSE131835_VAT_CWL_CWS_ef": -0.1149,
+        "GSE131835_VAT_CWL_CWS_p": 0.30424052377807353,
+        "GSE131835_VAT_CWL_CWS_q": 0.8378930128516564
+      }
+    ]
+  }
+}

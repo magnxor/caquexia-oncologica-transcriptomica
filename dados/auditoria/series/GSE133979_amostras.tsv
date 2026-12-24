@@ -1,0 +1,69 @@
+gsm	title	src	org	gpl	tissue	sex	diagnosis
+GSM3931595	S002_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	Pancreatic ductal adenocarcinoma
+GSM3931596	S004_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	Pancreatic ductal adenocarcinoma
+GSM3931597	S005_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	Pancreatic ductal adenocarcinoma
+GSM3931598	S006_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	Pancreatic ductal adenocarcinoma
+GSM3931599	S007_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	Pancreatic ductal adenocarcinoma
+GSM3931600	S008_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	Pancreatic ductal adenocarcinoma
+GSM3931601	S009_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	Pancreatic ductal adenocarcinoma
+GSM3931602	S011_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	Pancreatic ductal adenocarcinoma
+GSM3931603	S012_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	Pancreatic ductal adenocarcinoma
+GSM3931604	S014_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	Pancreatic ductal adenocarcinoma
+GSM3931605	S015_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	Pancreatic ductal adenocarcinoma
+GSM3931606	S017_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	Pancreatic ductal adenocarcinoma
+GSM3931607	S018_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	Pancreatic ductal adenocarcinoma
+GSM3931608	M018_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	Pancreatic ductal adenocarcinoma
+GSM3931609	S019_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	Pancreatic ductal adenocarcinoma
+GSM3931610	S020_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	Pancreatic ductal adenocarcinoma
+GSM3931611	S023_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	Pancreatic ductal adenocarcinoma
+GSM3931612	S024_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	Pancreatic ductal adenocarcinoma
+GSM3931613	S025_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	Pancreatic ductal adenocarcinoma
+GSM3931614	S027_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	Pancreatic ductal adenocarcinoma
+GSM3931615	S028_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	Pancreatic ductal adenocarcinoma
+GSM3931616	S029_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	Pancreatic ductal adenocarcinoma
+GSM3931617	S031_Muscle	PDAC muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	Pancreatic ductal adenocarcinoma
+GSM3931618	C001_Muscle	Control muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	None
+GSM3931619	C003_Muscle	Control muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	None
+GSM3931620	C004_Muscle	Control muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	None
+GSM3931621	C005_Muscle	Control muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	None
+GSM3931622	C009_Muscle	Control muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	None
+GSM3931623	C010_Muscle	Control muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	None
+GSM3931624	C011_Muscle	Control muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	None
+GSM3931625	C013_Muscle	Control muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	None
+GSM3931626	C014_Muscle	Control muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Female	None
+GSM3931627	C016_Muscle	Control muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	None
+GSM3931628	C017_Muscle	Control muscle	Homo sapiens	GPL17303	Rectus abdominis muscle	Male	None
+GSM3931629	S002_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	Pancreatic ductal adenocarcinoma
+GSM3931630	S004_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	Pancreatic ductal adenocarcinoma
+GSM3931631	S005_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	Pancreatic ductal adenocarcinoma
+GSM3931632	S006_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	Pancreatic ductal adenocarcinoma
+GSM3931633	S007_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	Pancreatic ductal adenocarcinoma
+GSM3931634	S008_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	Pancreatic ductal adenocarcinoma
+GSM3931635	S009_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	Pancreatic ductal adenocarcinoma
+GSM3931636	S011_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	Pancreatic ductal adenocarcinoma
+GSM3931637	S012_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	Pancreatic ductal adenocarcinoma
+GSM3931638	S014_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	Pancreatic ductal adenocarcinoma
+GSM3931639	S015_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	Pancreatic ductal adenocarcinoma
+GSM3931640	S017_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	Pancreatic ductal adenocarcinoma
+GSM3931641	S018_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	Pancreatic ductal adenocarcinoma
+GSM3931642	S019_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	Pancreatic ductal adenocarcinoma
+GSM3931643	S020_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	Pancreatic ductal adenocarcinoma
+GSM3931644	S021_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	Pancreatic ductal adenocarcinoma
+GSM3931645	S023_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	Pancreatic ductal adenocarcinoma
+GSM3931646	S024_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	Pancreatic ductal adenocarcinoma
+GSM3931647	S025_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	Pancreatic ductal adenocarcinoma
+GSM3931648	S027_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	Pancreatic ductal adenocarcinoma
+GSM3931649	S028_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	Pancreatic ductal adenocarcinoma
+GSM3931650	S029_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	Pancreatic ductal adenocarcinoma
+GSM3931651	S031_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	Pancreatic ductal adenocarcinoma
+GSM3931652	M018_Adipose	PDAC adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	Pancreatic ductal adenocarcinoma
+GSM3931653	C003_Adipose	Control adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	None
+GSM3931654	C004_Adipose	Control adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	None
+GSM3931655	C005_Adipose	Control adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	None
+GSM3931656	C009_Adipose	Control adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	None
+GSM3931657	C010_Adipose	Control adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	None
+GSM3931658	C011_Adipose	Control adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	None
+GSM3931659	C013_Adipose	Control adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	None
+GSM3931660	C014_Adipose	Control adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Female	None
+GSM3931661	C016_Adipose	Control adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	None
+GSM3931662	C017_Adipose	Control adipose	Homo sapiens	GPL17303	Subcutaneous adipose	Male	None

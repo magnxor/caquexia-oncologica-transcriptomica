@@ -1,0 +1,15 @@
+# Dados brutos baixados do GEO
+dados/raw/
+
+# Logs de execução
+*.log
+resultados/logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema
+.DS_Store

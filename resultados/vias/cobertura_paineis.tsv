@@ -1,0 +1,43 @@
+id_assinatura	codigo	assinatura	bloco	matriz	n_total	n_presentes	cobertura_pct	status	genes_presentes	genes_ausentes	aliases_prev_symbol
+1	S01_proteolise_ups	Proteolise - ubiquitina-proteassoma	proteolise	GSE133979_musculo	6	6	100.0	AVALIAVEL	TRIM63,FBXO32,FBXO30,FOXO1,FOXO3,FOXP1		
+1	S01_proteolise_ups	Proteolise - ubiquitina-proteassoma	proteolise	GSE133979_SAT	6	5	83.3	AVALIAVEL	FBXO32,FBXO30,FOXO1,FOXO3,FOXP1	TRIM63	
+1	S01_proteolise_ups	Proteolise - ubiquitina-proteassoma	proteolise	GSE131835	6	6	100.0	AVALIAVEL	TRIM63,FBXO32,FBXO30,FOXO1,FOXO3,FOXP1		
+2	S02_proteolise_autofagia	Proteolise - autofagia-lisossomo	proteolise	GSE133979_musculo	8	7	87.5	AVALIAVEL	BECN1,ATG5,ATG7,GABARAPL1,BNIP3,SQSTM1,CTSL1	MAP1LC3B	CTSL->CTSL1
+2	S02_proteolise_autofagia	Proteolise - autofagia-lisossomo	proteolise	GSE133979_SAT	8	7	87.5	AVALIAVEL	BECN1,ATG5,ATG7,GABARAPL1,BNIP3,SQSTM1,CTSL1	MAP1LC3B	CTSL->CTSL1
+2	S02_proteolise_autofagia	Proteolise - autofagia-lisossomo	proteolise	GSE131835	8	8	100.0	AVALIAVEL	MAP1LC3B,BECN1,ATG5,ATG7,GABARAPL1,BNIP3,SQSTM1,CTSL		
+3	S03_activina_smad_bmp	Activina/miostatina-SMAD2/3 vs BMP-SMAD1/5/8	proteolise	GSE133979_musculo	8	7	87.5	AVALIAVEL	INHBA,MSTN,ACVR2B,SMAD2,SMAD3,SMAD1,SMAD5	NOG	
+3	S03_activina_smad_bmp	Activina/miostatina-SMAD2/3 vs BMP-SMAD1/5/8	proteolise	GSE133979_SAT	8	6	75.0	AVALIAVEL	INHBA,ACVR2B,SMAD2,SMAD3,SMAD1,SMAD5	MSTN,NOG	
+3	S03_activina_smad_bmp	Activina/miostatina-SMAD2/3 vs BMP-SMAD1/5/8	proteolise	GSE131835	8	8	100.0	AVALIAVEL	INHBA,MSTN,ACVR2B,SMAD2,SMAD3,SMAD1,SMAD5,NOG		
+4	S04_jak_stat3_nfkb	Inflamacao JAK-STAT3 / NF-kB	neuroimune	GSE133979_musculo	7	6	85.7	AVALIAVEL	STAT3,SOCS3,NFKB1,RELA,IL6R,OSMR	EDA2R	
+4	S04_jak_stat3_nfkb	Inflamacao JAK-STAT3 / NF-kB	neuroimune	GSE133979_SAT	7	6	85.7	AVALIAVEL	STAT3,SOCS3,NFKB1,RELA,IL6R,OSMR	EDA2R	
+4	S04_jak_stat3_nfkb	Inflamacao JAK-STAT3 / NF-kB	neuroimune	GSE131835	7	7	100.0	AVALIAVEL	STAT3,SOCS3,NFKB1,RELA,IL6R,OSMR,EDA2R		
+5	S05_lipolise	Lipolise	lipolise_browning	GSE133979_musculo	5	5	100.0	AVALIAVEL	PNPLA2,LIPE,MGLL,ABHD5,PLIN1		
+5	S05_lipolise	Lipolise	lipolise_browning	GSE133979_SAT	5	5	100.0	AVALIAVEL	PNPLA2,LIPE,MGLL,ABHD5,PLIN1		
+5	S05_lipolise	Lipolise	lipolise_browning	GSE131835	5	5	100.0	AVALIAVEL	PNPLA2,LIPE,MGLL,ABHD5,PLIN1		
+6	S06_beta_adrenergico	Beta-adrenergico / simpatico	lipolise_browning_neuroimune	GSE133979_musculo	4	3	75.0	AVALIAVEL	ADRB1,ADRB2,PRKACA	ADRB3	
+6	S06_beta_adrenergico	Beta-adrenergico / simpatico	lipolise_browning_neuroimune	GSE133979_SAT	4	3	75.0	AVALIAVEL	ADRB1,ADRB2,PRKACA	ADRB3	
+6	S06_beta_adrenergico	Beta-adrenergico / simpatico	lipolise_browning_neuroimune	GSE131835	4	4	100.0	AVALIAVEL	ADRB1,ADRB2,ADRB3,PRKACA		
+7	S07_browning_termogenese	Browning / termogenese	lipolise_browning	GSE133979_musculo	6	4	66.7	AVALIAVEL	PPARGC1A,PRDM16,CIDEA,DIO2	UCP1,TMEM26	
+7	S07_browning_termogenese	Browning / termogenese	lipolise_browning	GSE133979_SAT	6	4	66.7	AVALIAVEL	PPARGC1A,PRDM16,CIDEA,DIO2	UCP1,TMEM26	
+7	S07_browning_termogenese	Browning / termogenese	lipolise_browning	GSE131835	6	6	100.0	AVALIAVEL	UCP1,PPARGC1A,PRDM16,CIDEA,DIO2,TMEM26		
+8	S08_mediadores_pro_lipoliticos	Mediadores pro-lipoliticos	lipolise_browning	GSE133979_musculo	4	4	100.0	AVALIAVEL	PTHLH,AZGP1,GDF15,IL6		
+8	S08_mediadores_pro_lipoliticos	Mediadores pro-lipoliticos	lipolise_browning	GSE133979_SAT	4	4	100.0	AVALIAVEL	PTHLH,AZGP1,GDF15,IL6		
+8	S08_mediadores_pro_lipoliticos	Mediadores pro-lipoliticos	lipolise_browning	GSE131835	4	4	100.0	AVALIAVEL	PTHLH,AZGP1,GDF15,IL6		
+9	S09_citocinas_quimiocinas	Citocinas / quimiocinas	neuroimune	GSE133979_musculo	10	8	80.0	AVALIAVEL	IL6,TNF,LIF,OSM,CCL2,IL8,CXCL10,CXCL12	IL1B,IFNG	CXCL8->IL8
+9	S09_citocinas_quimiocinas	Citocinas / quimiocinas	neuroimune	GSE133979_SAT	10	8	80.0	AVALIAVEL	IL6,TNF,IL1B,OSM,CCL2,IL8,CXCL10,CXCL12	IFNG,LIF	CXCL8->IL8
+9	S09_citocinas_quimiocinas	Citocinas / quimiocinas	neuroimune	GSE131835	10	10	100.0	AVALIAVEL	IL6,TNF,IL1B,IFNG,LIF,OSM,CCL2,CXCL8,CXCL10,CXCL12		
+10	S10_gdf15_gfral	GDF15-GFRAL	neuroimune	GSE133979_musculo	3	2	66.7	NAO_AVALIAVEL	GDF15,RET	GFRAL	
+10	S10_gdf15_gfral	GDF15-GFRAL	neuroimune	GSE133979_SAT	3	2	66.7	NAO_AVALIAVEL	GDF15,RET	GFRAL	
+10	S10_gdf15_gfral	GDF15-GFRAL	neuroimune	GSE131835	3	3	100.0	AVALIAVEL	GDF15,GFRAL,RET		
+11	S11_inervacao_jnm	Inervacao / JNM / denervacao	neuroimune	GSE133979_musculo	8	7	87.5	AVALIAVEL	NCAM1,MUSK,AGRN,CHRNA1,CHRNG,NGF,GDNF	BDNF	
+11	S11_inervacao_jnm	Inervacao / JNM / denervacao	neuroimune	GSE133979_SAT	8	2	25.0	NAO_AVALIAVEL	NCAM1,AGRN	MUSK,CHRNA1,CHRNG,NGF,BDNF,GDNF	
+11	S11_inervacao_jnm	Inervacao / JNM / denervacao	neuroimune	GSE131835	8	8	100.0	AVALIAVEL	NCAM1,MUSK,AGRN,CHRNA1,CHRNG,NGF,BDNF,GDNF		
+12	S12_infiltrado_imune	Infiltrado imune	neuroimune_composicao	GSE133979_musculo	5	5	100.0	AVALIAVEL	PTPRC,CD68,CD163,ITGAM,MRC1		
+12	S12_infiltrado_imune	Infiltrado imune	neuroimune_composicao	GSE133979_SAT	5	5	100.0	AVALIAVEL	PTPRC,CD68,CD163,ITGAM,MRC1		
+12	S12_infiltrado_imune	Infiltrado imune	neuroimune_composicao	GSE131835	5	4	80.0	AVALIAVEL	PTPRC,CD163,ITGAM,MRC1	CD68	
+13	S13_celulas_b_ig	Celulas B / plasmocitos / imunoglobulinas	neuroimune	GSE133979_musculo	6	2	33.3	NAO_AVALIAVEL	CD79A,IGJ	MS4A1,SDC1,MZB1,IGHG1	JCHAIN->IGJ
+13	S13_celulas_b_ig	Celulas B / plasmocitos / imunoglobulinas	neuroimune	GSE133979_SAT	6	3	50.0	AVALIAVEL	CD79A,MZB1,IGJ	MS4A1,SDC1,IGHG1	JCHAIN->IGJ
+13	S13_celulas_b_ig	Celulas B / plasmocitos / imunoglobulinas	neuroimune	GSE131835	6	5	83.3	AVALIAVEL	MS4A1,CD79A,SDC1,MZB1,JCHAIN	IGHG1	
+14	S14_complemento	Complemento	neuroimune	GSE133979_musculo	6	5	83.3	AVALIAVEL	C1QA,C1QB,C1QC,C3,C3AR1	C5AR1	
+14	S14_complemento	Complemento	neuroimune	GSE133979_SAT	6	5	83.3	AVALIAVEL	C1QA,C1QB,C1QC,C3,C3AR1	C5AR1	
+14	S14_complemento	Complemento	neuroimune	GSE131835	6	6	100.0	AVALIAVEL	C1QA,C1QB,C1QC,C3,C3AR1,C5AR1		

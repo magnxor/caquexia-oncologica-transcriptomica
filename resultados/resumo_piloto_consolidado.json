@@ -1,0 +1,3255 @@
+{
+  "ambiente": {
+    "python": "3.13.5",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.0.6",
+    "matplotlib": "3.11.2",
+    "seed": 20261224,
+    "tempo_execucao_s": 186.0,
+    "espaco_livre_workspace_gb": 15.78
+  },
+  "modulo0": {
+    "GSE133979": {
+      "c017_renamed_to_c017_adipose": true,
+      "mus_shape": [
+        14175,
+        34
+      ],
+      "sat_shape": [
+        12908,
+        34
+      ],
+      "n_paired_donors": 33,
+      "only_muscle_donors": [
+        "C001"
+      ],
+      "only_sat_donors": [
+        "S021"
+      ],
+      "mus_groups": {
+        "PDAC": 23,
+        "CONTROLE": 11
+      },
+      "sat_groups": {
+        "PDAC": 24,
+        "CONTROLE": 10
+      },
+      "mus_sex_by_group": {
+        "F": {
+          "CONTROLE": 6,
+          "PDAC": 11
+        },
+        "M": {
+          "CONTROLE": 5,
+          "PDAC": 12
+        }
+      },
+      "sat_sex_by_group": {
+        "F": {
+          "CONTROLE": 5,
+          "PDAC": 12
+        },
+        "M": {
+          "CONTROLE": 5,
+          "PDAC": 12
+        }
+      },
+      "age_available": false
+    },
+    "GSE131835": {
+      "raw_group_labels": {
+        "CWS": 16,
+        "CWL": 16,
+        "CONTROL": 15,
+        "CONTROl": 1
+      },
+      "normalized_group_labels": {
+        "CWS": 16,
+        "CWL": 16,
+        "CONTROL": 16
+      },
+      "n_arrays": 48,
+      "n_donor_profiles": 23,
+      "ambiguous_donor_id": "D_CWS_06",
+      "ambiguous_gsms": [
+        {
+          "gsm": "GSM3821251",
+          "title": "VIS_CWS_2",
+          "deposito": "VAT"
+        },
+        {
+          "gsm": "GSM3821268",
+          "title": "SC_CWS_5",
+          "deposito": "SAT"
+        },
+        {
+          "gsm": "GSM3821284",
+          "title": "VIS_CWS_6",
+          "deposito": "VAT"
+        },
+        {
+          "gsm": "GSM3821311",
+          "title": "SC_CWS_8",
+          "deposito": "SAT"
+        }
+      ],
+      "divergent_weight_donor_ids": [
+        "D_CWS_03"
+      ],
+      "divergent_weight_rows": [
+        {
+          "gsm": "GSM3821249",
+          "title": "VIS_CWS_1",
+          "deposito": "VAT",
+          "weight(kg)": 88.0
+        },
+        {
+          "gsm": "GSM3821258",
+          "title": "SC_CWS_1",
+          "deposito": "SAT",
+          "weight(kg)": 115.0
+        }
+      ],
+      "donor_counts_by_group": {
+        "CONTROL": 8,
+        "CWL": 8,
+        "CWS": 7
+      },
+      "donor_age_range_by_group": {
+        "CONTROL": [
+          41.0,
+          60.0,
+          51.0
+        ],
+        "CWL": [
+          56.0,
+          81.0,
+          70.0
+        ],
+        "CWS": [
+          51.0,
+          65.0,
+          58.0
+        ]
+      },
+      "donor_sex_by_group": {
+        "F": {
+          "CONTROL": 4,
+          "CWL": 3,
+          "CWS": 2
+        },
+        "M": {
+          "CONTROL": 4,
+          "CWL": 5,
+          "CWS": 5
+        }
+      },
+      "mapping_source": "dados/referencia/harmonizacao_ensembl116.tsv.gz",
+      "n_probes_total": 17710,
+      "n_probes_mapped_hgnc": 17583,
+      "n_probes_unmapped_kept_ensg": 127,
+      "mapping_rate_pct": 99.28,
+      "n_duplicate_hgnc_resolved_by_iqr": 0
+    }
+  },
+  "modulo1": {
+    "sha256_verificacao": [
+      {
+        "dataset": "GSE133979",
+        "arquivo": "dados/raw/GSE133979/GSE133979_Rectus_Abdominis_Muscle_variance_stabilized_counts.txt.gz",
+        "bytes": 2356880,
+        "sha256_esperado": "0cad5a6c5b3f739617e4431ece1c2d3881e650ae5489fe6e1082e0012e3cf1f4",
+        "sha256_calculado": "0cad5a6c5b3f739617e4431ece1c2d3881e650ae5489fe6e1082e0012e3cf1f4",
+        "confere": true
+      },
+      {
+        "dataset": "GSE133979",
+        "arquivo": "dados/raw/GSE133979/GSE133979_Subcutaneous_adipose_variance_stabilized_counts.txt.gz",
+        "bytes": 2363687,
+        "sha256_esperado": "e1aaa2cd470dd712f2a61335d1e79353fc2fd51d6c2e03d11f8648726f232773",
+        "sha256_calculado": "e1aaa2cd470dd712f2a61335d1e79353fc2fd51d6c2e03d11f8648726f232773",
+        "confere": true
+      },
+      {
+        "dataset": "GSE133979",
+        "arquivo": "dados/raw/GSE133979/GSE133979_series_matrix.txt.gz",
+        "bytes": 5054,
+        "sha256_esperado": "0b0359dd3ae6183aef3a0213b5ab15f71e58aeabdf2fb92b7a93db96d26361a6",
+        "sha256_calculado": "0b0359dd3ae6183aef3a0213b5ab15f71e58aeabdf2fb92b7a93db96d26361a6",
+        "confere": true
+      },
+      {
+        "dataset": "GSE133979",
+        "arquivo": "dados/raw/GSE133979/GSE133979_family.soft.gz",
+        "bytes": 5844,
+        "sha256_esperado": "849fd304cdc32f4fae37b57ccf21a415064d886b5b889d21330b6bd85bbd6ceb",
+        "sha256_calculado": "849fd304cdc32f4fae37b57ccf21a415064d886b5b889d21330b6bd85bbd6ceb",
+        "confere": true
+      },
+      {
+        "dataset": "GSE131835",
+        "arquivo": "dados/raw/GSE131835/GSE131835_series_matrix.txt.gz",
+        "bytes": 4616084,
+        "sha256_esperado": "b9656c8cac110909047ad3305500ae8918e9131fdc3bc199c613e32b014fe4ce",
+        "sha256_calculado": "b9656c8cac110909047ad3305500ae8918e9131fdc3bc199c613e32b014fe4ce",
+        "confere": true
+      },
+      {
+        "dataset": "GSE131835",
+        "arquivo": "dados/raw/GSE131835/GSE131835_family.soft.gz",
+        "bytes": 7971120,
+        "sha256_esperado": "de6d7be3abfe7fde142435c9f5f587dc2a2f6fef02e4b8e1f8c93a8eea4cefae",
+        "sha256_calculado": "de6d7be3abfe7fde142435c9f5f587dc2a2f6fef02e4b8e1f8c93a8eea4cefae",
+        "confere": true
+      }
+    ],
+    "integridade_matrizes": [
+      {
+        "matriz": "GSE133979_musculo",
+        "n_genes_inicial": 14175,
+        "n_amostras": 34,
+        "n_na": 0,
+        "n_inf": 0,
+        "n_duplicatas_id": 0,
+        "n_variancia_zero_removidos": 0,
+        "n_genes_apos_filtro_var0": 14175,
+        "min": 3.656953206,
+        "p05": 4.124791614,
+        "mediana": 6.541467571,
+        "p95": 10.2684955735,
+        "max": 18.50051757
+      },
+      {
+        "matriz": "GSE133979_SAT",
+        "n_genes_inicial": 12908,
+        "n_amostras": 34,
+        "n_na": 0,
+        "n_inf": 0,
+        "n_duplicatas_id": 0,
+        "n_variancia_zero_removidos": 0,
+        "n_genes_apos_filtro_var0": 12908,
+        "min": 4.283328522,
+        "p05": 5.549673466,
+        "mediana": 7.869917807,
+        "p95": 11.052177062499997,
+        "max": 18.89566072
+      },
+      {
+        "matriz": "GSE131835_VAT_SAT",
+        "n_genes_inicial": 17710,
+        "n_amostras": 48,
+        "n_na": 0,
+        "n_inf": 0,
+        "n_duplicatas_id": 0,
+        "n_variancia_zero_removidos": 0,
+        "n_genes_apos_filtro_var0": 17710,
+        "min": -1.292607757,
+        "p05": -0.25090591209999996,
+        "mediana": 0.262095523,
+        "p95": 1.7097309242499996,
+        "max": 5.766753916
+      }
+    ],
+    "pca_var_explicada": {
+      "GSE133979_musculo": [
+        0.1961,
+        0.144,
+        0.0701,
+        0.0554,
+        0.0519
+      ],
+      "GSE133979_SAT": [
+        0.2068,
+        0.1222,
+        0.1017,
+        0.0757,
+        0.0611
+      ],
+      "GSE131835_VAT_SAT": [
+        0.323,
+        0.1545,
+        0.0986,
+        0.0517,
+        0.0462
+      ]
+    },
+    "gse131835_clustering_deposito_2clusters": {
+      "1": {
+        "SAT": 24,
+        "VAT": 23
+      },
+      "2": {
+        "SAT": 0,
+        "VAT": 1
+      }
+    },
+    "gse131835_distancias_outliers_descritivas": [
+      {
+        "gsm": "GSM3821249",
+        "title": "VIS_CWS_1",
+        "donor_id": "D_CWS_03",
+        "deposito": "VAT",
+        "flag": "peso_88_115",
+        "dist_centroide_CWS_PC1_5": 4.45,
+        "mediana_dist_CWS": 6.143,
+        "max_dist_CWS": 19.375
+      },
+      {
+        "gsm": "GSM3821251",
+        "title": "VIS_CWS_2",
+        "donor_id": "D_CWS_06",
+        "deposito": "VAT",
+        "flag": "perfil_ambiguo",
+        "dist_centroide_CWS_PC1_5": 5.191,
+        "mediana_dist_CWS": 6.143,
+        "max_dist_CWS": 19.375
+      },
+      {
+        "gsm": "GSM3821284",
+        "title": "VIS_CWS_6",
+        "donor_id": "D_CWS_06",
+        "deposito": "VAT",
+        "flag": "perfil_ambiguo",
+        "dist_centroide_CWS_PC1_5": 7.053,
+        "mediana_dist_CWS": 6.143,
+        "max_dist_CWS": 19.375
+      },
+      {
+        "gsm": "GSM3821258",
+        "title": "SC_CWS_1",
+        "donor_id": "D_CWS_03",
+        "deposito": "SAT",
+        "flag": "peso_88_115",
+        "dist_centroide_CWS_PC1_5": 4.303,
+        "mediana_dist_CWS": 7.47,
+        "max_dist_CWS": 13.915
+      },
+      {
+        "gsm": "GSM3821268",
+        "title": "SC_CWS_5",
+        "donor_id": "D_CWS_06",
+        "deposito": "SAT",
+        "flag": "perfil_ambiguo",
+        "dist_centroide_CWS_PC1_5": 7.45,
+        "mediana_dist_CWS": 7.47,
+        "max_dist_CWS": 13.915
+      },
+      {
+        "gsm": "GSM3821311",
+        "title": "SC_CWS_8",
+        "donor_id": "D_CWS_06",
+        "deposito": "SAT",
+        "flag": "perfil_ambiguo",
+        "dist_centroide_CWS_PC1_5": 10.304,
+        "mediana_dist_CWS": 7.47,
+        "max_dist_CWS": 13.915
+      }
+    ],
+    "associacoes_significativas_q005": [
+      {
+        "matriz": "GSE133979_musculo",
+        "pc": "PC2",
+        "covariavel": "grupo",
+        "estatistica": 6.9279503105590265,
+        "p": 0.008485888647688023,
+        "q_bh": 0.028286295492293414
+      },
+      {
+        "matriz": "GSE133979_musculo",
+        "pc": "PC2",
+        "covariavel": "sexo",
+        "estatistica": 12.464162135442422,
+        "p": 0.00041483455553660044,
+        "q_bh": 0.004148345555366004
+      },
+      {
+        "matriz": "GSE133979_musculo",
+        "pc": "PC3",
+        "covariavel": "sexo",
+        "estatistica": 9.716559565002484,
+        "p": 0.0018261504844021214,
+        "q_bh": 0.009130752422010608
+      },
+      {
+        "matriz": "GSE133979_SAT",
+        "pc": "PC2",
+        "covariavel": "grupo",
+        "estatistica": 7.822857142857146,
+        "p": 0.005158957570721308,
+        "q_bh": 0.025794787853606543
+      },
+      {
+        "matriz": "GSE133979_SAT",
+        "pc": "PC4",
+        "covariavel": "sexo",
+        "estatistica": 21.461492832427098,
+        "p": 3.6100577162003096e-06,
+        "q_bh": 3.6100577162003096e-05
+      },
+      {
+        "matriz": "GSE133979_SAT",
+        "pc": "PC5",
+        "covariavel": "sexo",
+        "estatistica": 6.235788433020275,
+        "p": 0.01251938433141159,
+        "q_bh": 0.0417312811047053
+      },
+      {
+        "matriz": "GSE131835_VAT_SAT",
+        "pc": "PC1",
+        "covariavel": "deposito",
+        "estatistica": 20.020833333333343,
+        "p": 7.660302094057383e-06,
+        "q_bh": 0.00026811057329200844
+      },
+      {
+        "matriz": "GSE131835_VAT_SAT",
+        "pc": "PC2",
+        "covariavel": "deposito",
+        "estatistica": 14.394557823129247,
+        "p": 0.00014823008323714651,
+        "q_bh": 0.002114952902179897
+      },
+      {
+        "matriz": "GSE131835_VAT_SAT",
+        "pc": "PC2",
+        "covariavel": "imc",
+        "estatistica": -0.3836815875123768,
+        "p": 0.007101618928152099,
+        "q_bh": 0.04142611041422058
+      },
+      {
+        "matriz": "GSE131835_VAT_SAT",
+        "pc": "PC3",
+        "covariavel": "age",
+        "estatistica": -0.38856318112034866,
+        "p": 0.006348095949466195,
+        "q_bh": 0.04142611041422058
+      },
+      {
+        "matriz": "GSE131835_VAT_SAT",
+        "pc": "PC3",
+        "covariavel": "imc",
+        "estatistica": 0.5148167074691766,
+        "p": 0.00018128167732970547,
+        "q_bh": 0.002114952902179897
+      },
+      {
+        "matriz": "GSE131835_VAT_SAT",
+        "pc": "PC4",
+        "covariavel": "weight loss %",
+        "estatistica": -0.7768407644763708,
+        "p": 0.00040011310253580966,
+        "q_bh": 0.0035009896471883345
+      }
+    ]
+  },
+  "modulo2": {
+    "verificacao_estimador_H0": {
+      "desenho_GSE133979": {
+        "n_genes_sim": 5000,
+        "n_samples": 34,
+        "prop_p_lt_005": 0.051,
+        "prop_p_lt_001": 0.0126,
+        "n_q_lt_005": 0,
+        "ks_stat": 0.008696899200441921,
+        "ks_p": 0.8405800276859701,
+        "d0_est": 7.9011112968012975
+      },
+      "desenho_GSE131835": {
+        "n_genes_sim": 5000,
+        "n_samples": 23,
+        "prop_p_lt_005": 0.0502,
+        "prop_p_lt_001": 0.0072,
+        "n_q_lt_005": 0,
+        "ks_stat": 0.008026000436206604,
+        "ks_p": 0.9015051790201706,
+        "d0_est": 8.051962944632717
+      }
+    },
+    "controle_positivo_VAT_vs_SAT_aprovado": true,
+    "controle_positivo_n_q005": 2756,
+    "contrastes": {
+      "gse133979_musculo_nao_ajustado": {
+        "n_genes": 14175,
+        "n_p_lt_005": 2040,
+        "n_q_lt_010_qualquer_efeito": 182,
+        "n_q_lt_005_qualquer_efeito": 53,
+        "n_detectavel_q010_ef05": 65,
+        "n_detectavel_q005_ef05": 28,
+        "n_up_detectavel_q010": 23,
+        "n_down_detectavel_q010": 42,
+        "min_p": 1.9421860727921904e-07,
+        "min_q": 0.0027530487581829298,
+        "top5": [
+          {
+            "gene": "EIF4EBP1",
+            "efeito_deltaVST": 1.3544972296996054,
+            "t_mod": 6.379957030093997,
+            "p": 1.9421860727921904e-07,
+            "q": 0.0027530487581829298
+          },
+          {
+            "gene": "GGT7",
+            "efeito_deltaVST": 0.6582690943280654,
+            "t_mod": 5.42601226686411,
+            "p": 3.7832473180980004e-06,
+            "q": 0.026813765367019578
+          },
+          {
+            "gene": "CDCA7",
+            "efeito_deltaVST": 0.6229993087272738,
+            "t_mod": 5.2360203333935065,
+            "p": 6.827269601069152e-06,
+            "q": 0.032258848865051745
+          },
+          {
+            "gene": "ITFG2",
+            "efeito_deltaVST": 0.44219410154940975,
+            "t_mod": 4.988554694434945,
+            "p": 1.4686252119454298e-05,
+            "q": 0.038452879337160045
+          },
+          {
+            "gene": "RBFOX1",
+            "efeito_deltaVST": 0.5560662554071124,
+            "t_mod": 4.9637295039964755,
+            "p": 1.585543461940627e-05,
+            "q": 0.038452879337160045
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 14175,
+          "n_samples": 34,
+          "rank": 2,
+          "df_residual": 32.0,
+          "d0": 4.919623238134765,
+          "d0_infinite": false,
+          "s0_sq": 0.08461048715073108,
+          "df_total": 36.91962323813476,
+          "c_var": 0.13438735177865616
+        }
+      },
+      "gse133979_musculo_ajustado_sexo": {
+        "n_genes": 14175,
+        "n_p_lt_005": 2188,
+        "n_q_lt_010_qualquer_efeito": 280,
+        "n_q_lt_005_qualquer_efeito": 77,
+        "n_detectavel_q010_ef05": 92,
+        "n_detectavel_q005_ef05": 47,
+        "n_up_detectavel_q010": 36,
+        "n_down_detectavel_q010": 56,
+        "min_p": 2.0821260478311582e-07,
+        "min_q": 0.0029514136728006667,
+        "top5": [
+          {
+            "gene": "EIF4EBP1",
+            "efeito_deltaVST": 1.3648300193809526,
+            "t_mod": 6.390873783623327,
+            "p": 2.0821260478311582e-07,
+            "q": 0.0029514136728006667
+          },
+          {
+            "gene": "CDCA7",
+            "efeito_deltaVST": 0.6366100017063498,
+            "t_mod": 5.527077724369129,
+            "p": 2.9680443088738763e-06,
+            "q": 0.021036014039143597
+          },
+          {
+            "gene": "GGT7",
+            "efeito_deltaVST": 0.6538912834047617,
+            "t_mod": 5.337424042414282,
+            "p": 5.320717827488595e-06,
+            "q": 0.02514039173488361
+          },
+          {
+            "gene": "SNORA52",
+            "efeito_deltaVST": 0.49433077105555623,
+            "t_mod": 5.051089408622283,
+            "p": 1.2811055795058823e-05,
+            "q": 0.03512126448349998
+          },
+          {
+            "gene": "ART3",
+            "efeito_deltaVST": 0.9475954900555548,
+            "t_mod": 4.997985608658973,
+            "p": 1.5070881549700068e-05,
+            "q": 0.03512126448349998
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 14175,
+          "n_samples": 34,
+          "rank": 3,
+          "df_residual": 31.0,
+          "d0": 5.0473032597247345,
+          "d0_infinite": false,
+          "s0_sq": 0.08297334343238769,
+          "df_total": 36.047303259724735,
+          "c_var": 0.13492063492063489
+        }
+      },
+      "gse133979_musculo_estrato_sexo_M": {
+        "n_genes": 14175,
+        "n_p_lt_005": 1315,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 2.1332431789894318e-05,
+        "min_q": 0.2777997297339891,
+        "top5": [
+          {
+            "gene": "PITPNM1",
+            "efeito_deltaVST": -0.843461642566668,
+            "t_mod": -5.526952757692319,
+            "p": 2.1332431789894318e-05,
+            "q": 0.2777997297339891
+          },
+          {
+            "gene": "SSPN",
+            "efeito_deltaVST": 0.7996649163499984,
+            "t_mod": 5.256791697746734,
+            "p": 3.9195729062996694e-05,
+            "q": 0.2777997297339891
+          },
+          {
+            "gene": "LINC00152",
+            "efeito_deltaVST": -0.555821202483333,
+            "t_mod": -4.951905879009764,
+            "p": 7.8523910730886e-05,
+            "q": 0.3266202523752372
+          },
+          {
+            "gene": "PSMD5",
+            "efeito_deltaVST": 1.771573947033333,
+            "t_mod": 4.8293447862850805,
+            "p": 0.00010404976819596305,
+            "q": 0.3266202523752372
+          },
+          {
+            "gene": "NOTUM",
+            "efeito_deltaVST": 1.2526547319666663,
+            "t_mod": 4.744027548769757,
+            "p": 0.00012665087284519813,
+            "q": 0.3266202523752372
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 14175,
+          "n_samples": 17,
+          "rank": 2,
+          "df_residual": 15.0,
+          "d0": 4.837238644031619,
+          "d0_infinite": false,
+          "s0_sq": 0.08527122025084373,
+          "df_total": 19.83723864403162,
+          "c_var": 0.2833333333333334
+        }
+      },
+      "gse133979_musculo_estrato_sexo_F": {
+        "n_genes": 14175,
+        "n_p_lt_005": 1905,
+        "n_q_lt_010_qualquer_efeito": 34,
+        "n_q_lt_005_qualquer_efeito": 3,
+        "n_detectavel_q010_ef05": 31,
+        "n_detectavel_q005_ef05": 3,
+        "n_up_detectavel_q010": 20,
+        "n_down_detectavel_q010": 11,
+        "min_p": 1.162445027467379e-06,
+        "min_q": 0.013083223749919253,
+        "top5": [
+          {
+            "gene": "KCNQ5",
+            "efeito_deltaVST": 1.066470728530304,
+            "t_mod": 6.829217148372478,
+            "p": 1.162445027467379e-06,
+            "q": 0.013083223749919253
+          },
+          {
+            "gene": "FOXO1",
+            "efeito_deltaVST": 1.4209582711666666,
+            "t_mod": 6.610788824200154,
+            "p": 1.845957495579436e-06,
+            "q": 0.013083223749919253
+          },
+          {
+            "gene": "EIF4EBP1",
+            "efeito_deltaVST": 1.3729385048181826,
+            "t_mod": 6.263039930126377,
+            "p": 3.90440063525414e-06,
+            "q": 0.01844829300157581
+          },
+          {
+            "gene": "TIMP4",
+            "efeito_deltaVST": 1.3750404001969692,
+            "t_mod": 5.52363462403192,
+            "p": 2.017013911909526e-05,
+            "q": 0.05897986343417615
+          },
+          {
+            "gene": "TANC2",
+            "efeito_deltaVST": -0.6377791825000005,
+            "t_mod": -5.388300055554909,
+            "p": 2.74227475313024e-05,
+            "q": 0.05897986343417615
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 14175,
+          "n_samples": 17,
+          "rank": 2,
+          "df_residual": 15.0,
+          "d0": 5.198541441497036,
+          "d0_infinite": false,
+          "s0_sq": 0.07828800517835076,
+          "df_total": 20.198541441497035,
+          "c_var": 0.25757575757575757
+        }
+      },
+      "gse133979_sat_nao_ajustado": {
+        "n_genes": 12908,
+        "n_p_lt_005": 4829,
+        "n_q_lt_010_qualquer_efeito": 4237,
+        "n_q_lt_005_qualquer_efeito": 3057,
+        "n_detectavel_q010_ef05": 880,
+        "n_detectavel_q005_ef05": 786,
+        "n_up_detectavel_q010": 251,
+        "n_down_detectavel_q010": 629,
+        "min_p": 6.835724201404461e-08,
+        "min_q": 0.00023454759678224492,
+        "top5": [
+          {
+            "gene": "SOWAHC",
+            "efeito_deltaVST": -0.6735169982083309,
+            "t_mod": -6.762507277011008,
+            "p": 6.835724201404461e-08,
+            "q": 0.00023454759678224492
+          },
+          {
+            "gene": "L3MBTL4",
+            "efeito_deltaVST": 0.7426303080416683,
+            "t_mod": 6.735414823382776,
+            "p": 7.421418143802467e-08,
+            "q": 0.00023454759678224492
+          },
+          {
+            "gene": "TMEM50A",
+            "efeito_deltaVST": -0.8059363715083295,
+            "t_mod": -6.662873225944181,
+            "p": 9.25103302146339e-08,
+            "q": 0.00023454759678224492
+          },
+          {
+            "gene": "PPP2CA",
+            "efeito_deltaVST": -0.7453616765749983,
+            "t_mod": -6.641733371736873,
+            "p": 9.865261001879564e-08,
+            "q": 0.00023454759678224492
+          },
+          {
+            "gene": "OCRL",
+            "efeito_deltaVST": -0.9798208154333303,
+            "t_mod": -6.600882540174053,
+            "p": 1.1171043675541354e-07,
+            "q": 0.00023454759678224492
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 12908,
+          "n_samples": 34,
+          "rank": 2,
+          "df_residual": 32.0,
+          "d0": 3.8985014835711045,
+          "d0_infinite": false,
+          "s0_sq": 0.08062077310671867,
+          "df_total": 35.8985014835711,
+          "c_var": 0.1416666666666667
+        }
+      },
+      "gse133979_sat_ajustado_sexo": {
+        "n_genes": 12908,
+        "n_p_lt_005": 4843,
+        "n_q_lt_010_qualquer_efeito": 4235,
+        "n_q_lt_005_qualquer_efeito": 3040,
+        "n_detectavel_q010_ef05": 875,
+        "n_detectavel_q005_ef05": 786,
+        "n_up_detectavel_q010": 250,
+        "n_down_detectavel_q010": 625,
+        "min_p": 7.70745198520374e-08,
+        "min_q": 0.00031551232410325774,
+        "top5": [
+          {
+            "gene": "L3MBTL4",
+            "efeito_deltaVST": 0.742630308041668,
+            "t_mod": 6.766914341546224,
+            "p": 7.70745198520374e-08,
+            "q": 0.00031551232410325774
+          },
+          {
+            "gene": "SOWAHC",
+            "efeito_deltaVST": -0.6735169982083329,
+            "t_mod": -6.754174711676111,
+            "p": 8.006505788755039e-08,
+            "q": 0.00031551232410325774
+          },
+          {
+            "gene": "TNFRSF1A",
+            "efeito_deltaVST": -0.7831618516666664,
+            "t_mod": -6.705912670012783,
+            "p": 9.249545762842699e-08,
+            "q": 0.00031551232410325774
+          },
+          {
+            "gene": "PPP2CA",
+            "efeito_deltaVST": -0.7453616765750011,
+            "t_mod": -6.657592275663056,
+            "p": 1.0689259380685449e-07,
+            "q": 0.00031551232410325774
+          },
+          {
+            "gene": "TMEM50A",
+            "efeito_deltaVST": -0.8059363715083329,
+            "t_mod": -6.570555091584008,
+            "p": 1.387696367765505e-07,
+            "q": 0.00031551232410325774
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 12908,
+          "n_samples": 34,
+          "rank": 3,
+          "df_residual": 31.0,
+          "d0": 3.9506815936407547,
+          "d0_infinite": false,
+          "s0_sq": 0.08064189500804975,
+          "df_total": 34.95068159364075,
+          "c_var": 0.14166666666666683
+        }
+      },
+      "gse133979_sat_estrato_sexo_M": {
+        "n_genes": 12908,
+        "n_p_lt_005": 2722,
+        "n_q_lt_010_qualquer_efeito": 239,
+        "n_q_lt_005_qualquer_efeito": 7,
+        "n_detectavel_q010_ef05": 191,
+        "n_detectavel_q005_ef05": 7,
+        "n_up_detectavel_q010": 60,
+        "n_down_detectavel_q010": 131,
+        "min_p": 3.673386683423452e-07,
+        "min_q": 0.004741607530962992,
+        "top5": [
+          {
+            "gene": "IL8",
+            "efeito_deltaVST": -2.283268404166666,
+            "t_mod": -7.625263399160181,
+            "p": 3.673386683423452e-07,
+            "q": 0.004741607530962992
+          },
+          {
+            "gene": "CH25H",
+            "efeito_deltaVST": -2.302423719183334,
+            "t_mod": -7.161990927927314,
+            "p": 8.941142259840933e-07,
+            "q": 0.0057706132145013385
+          },
+          {
+            "gene": "SEC14L1P1",
+            "efeito_deltaVST": 0.8511424459999992,
+            "t_mod": 6.491547842857777,
+            "p": 3.4102196396282547e-06,
+            "q": 0.014673038369440505
+          },
+          {
+            "gene": "SEMA3E",
+            "efeito_deltaVST": 0.8985993132999989,
+            "t_mod": 6.156716588406841,
+            "p": 6.806104686218906e-06,
+            "q": 0.02182594484109185
+          },
+          {
+            "gene": "B3GNT2",
+            "efeito_deltaVST": -0.7332072582500004,
+            "t_mod": -6.05306855382866,
+            "p": 8.454425488492349e-06,
+            "q": 0.02182594484109185
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 12908,
+          "n_samples": 17,
+          "rank": 2,
+          "df_residual": 15.0,
+          "d0": 3.768989125080923,
+          "d0_infinite": false,
+          "s0_sq": 0.07716465885447903,
+          "df_total": 18.76898912508092,
+          "c_var": 0.2833333333333334
+        }
+      },
+      "gse133979_sat_estrato_sexo_F": {
+        "n_genes": 12908,
+        "n_p_lt_005": 3177,
+        "n_q_lt_010_qualquer_efeito": 1370,
+        "n_q_lt_005_qualquer_efeito": 276,
+        "n_detectavel_q010_ef05": 818,
+        "n_detectavel_q005_ef05": 244,
+        "n_up_detectavel_q010": 285,
+        "n_down_detectavel_q010": 533,
+        "min_p": 5.114391724694026e-07,
+        "min_q": 0.006601656838235048,
+        "top5": [
+          {
+            "gene": "MT1L",
+            "efeito_deltaVST": -1.1545118160666665,
+            "t_mod": -7.387692200497624,
+            "p": 5.114391724694026e-07,
+            "q": 0.006601656838235048
+          },
+          {
+            "gene": "OCRL",
+            "efeito_deltaVST": -1.0866050217999987,
+            "t_mod": -5.965411816016797,
+            "p": 9.36944996217797e-06,
+            "q": 0.027028844477644177
+          },
+          {
+            "gene": "GLTP",
+            "efeito_deltaVST": -0.6112424235166671,
+            "t_mod": -5.869439884653917,
+            "p": 1.1509348473802583e-05,
+            "q": 0.027028844477644177
+          },
+          {
+            "gene": "TBC1D2B",
+            "efeito_deltaVST": -0.9776895706666673,
+            "t_mod": -5.867899442733638,
+            "p": 1.154751881477868e-05,
+            "q": 0.027028844477644177
+          },
+          {
+            "gene": "ANXA3",
+            "efeito_deltaVST": 1.1700816805,
+            "t_mod": 5.817205177508751,
+            "p": 1.2878921902663878e-05,
+            "q": 0.027028844477644177
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 12908,
+          "n_samples": 17,
+          "rank": 2,
+          "df_residual": 15.0,
+          "d0": 4.142393169300372,
+          "d0_infinite": false,
+          "s0_sq": 0.08431325114347464,
+          "df_total": 19.142393169300373,
+          "c_var": 0.2833333333333334
+        }
+      },
+      "gse131835_vat_CWL_vs_CWS_primario": {
+        "n_genes": 17710,
+        "n_p_lt_005": 1190,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 0.0002401889352203033,
+        "min_q": 0.7359392060183665,
+        "top5": [
+          {
+            "gene": "PLK2",
+            "efeito_deltaLog2": 0.28577085596428564,
+            "t_mod": 4.296437175754068,
+            "p": 0.0002401889352203033,
+            "q": 0.7359392060183665
+          },
+          {
+            "gene": "RBPMS2",
+            "efeito_deltaLog2": -0.30963343976785707,
+            "t_mod": -4.2206901285514435,
+            "p": 0.0002915921707524059,
+            "q": 0.7359392060183665
+          },
+          {
+            "gene": "WNT7B",
+            "efeito_deltaLog2": 0.15804013498214278,
+            "t_mod": 4.088439800968882,
+            "p": 0.0004088354545615026,
+            "q": 0.7359392060183665
+          },
+          {
+            "gene": "ZBTB16",
+            "efeito_deltaLog2": -0.48019051712500005,
+            "t_mod": -4.024888648053826,
+            "p": 0.00048075156396217657,
+            "q": 0.7359392060183665
+          },
+          {
+            "gene": "HPF1",
+            "efeito_deltaLog2": 0.1785496179999998,
+            "t_mod": 4.022857422893782,
+            "p": 0.000483245695056875,
+            "q": 0.7359392060183665
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 3,
+          "df_residual": 20.0,
+          "d0": 4.452052558002805,
+          "d0_infinite": false,
+          "s0_sq": 0.010371011361566438,
+          "df_total": 24.452052558002805,
+          "c_var": 0.26785714285714285
+        }
+      },
+      "gse131835_vat_CWL_vs_CONTROL_primario": {
+        "n_genes": 17710,
+        "n_p_lt_005": 4758,
+        "n_q_lt_010_qualquer_efeito": 3305,
+        "n_q_lt_005_qualquer_efeito": 2123,
+        "n_detectavel_q010_ef05": 262,
+        "n_detectavel_q005_ef05": 259,
+        "n_up_detectavel_q010": 180,
+        "n_down_detectavel_q010": 82,
+        "min_p": 9.041582726282194e-19,
+        "min_q": 1.6012643008245767e-14,
+        "top5": [
+          {
+            "gene": "ITLN1",
+            "efeito_deltaLog2": 3.3321900082499987,
+            "t_mod": 24.617039208725515,
+            "p": 9.041582726282194e-19,
+            "q": 1.6012643008245767e-14
+          },
+          {
+            "gene": "OGN",
+            "efeito_deltaLog2": 1.6521884418749995,
+            "t_mod": 13.470344600738551,
+            "p": 8.228233228561756e-13,
+            "q": 7.286100523891435e-09
+          },
+          {
+            "gene": "CLDN1",
+            "efeito_deltaLog2": 2.178074756499999,
+            "t_mod": 11.56007368629879,
+            "p": 2.1216749795064158e-11,
+            "q": 1.252495462901954e-07
+          },
+          {
+            "gene": "MSLN",
+            "efeito_deltaLog2": 1.8171844181249996,
+            "t_mod": 11.30616677702271,
+            "p": 3.363109574796465e-11,
+            "q": 1.3074141009858526e-07
+          },
+          {
+            "gene": "ALOX15",
+            "efeito_deltaLog2": 1.3833905032499996,
+            "t_mod": 11.25533913378925,
+            "p": 3.6911747628059083e-11,
+            "q": 1.3074141009858526e-07
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 3,
+          "df_residual": 20.0,
+          "d0": 4.452052558002805,
+          "d0_infinite": false,
+          "s0_sq": 0.010371011361566438,
+          "df_total": 24.452052558002805,
+          "c_var": 0.25
+        }
+      },
+      "gse131835_vat_CWS_vs_CONTROL_primario": {
+        "n_genes": 17710,
+        "n_p_lt_005": 3072,
+        "n_q_lt_010_qualquer_efeito": 1342,
+        "n_q_lt_005_qualquer_efeito": 886,
+        "n_detectavel_q010_ef05": 213,
+        "n_detectavel_q005_ef05": 201,
+        "n_up_detectavel_q010": 164,
+        "n_down_detectavel_q010": 49,
+        "min_p": 6.308956457375002e-18,
+        "min_q": 1.117316188601113e-13,
+        "top5": [
+          {
+            "gene": "ITLN1",
+            "efeito_deltaLog2": 3.175060531142856,
+            "t_mod": 22.660863627813143,
+            "p": 6.308956457375002e-18,
+            "q": 1.117316188601113e-13
+          },
+          {
+            "gene": "OGN",
+            "efeito_deltaLog2": 1.6312801773392849,
+            "t_mod": 12.848903681592875,
+            "p": 2.2756420623319674e-12,
+            "q": 2.015081046194957e-08
+          },
+          {
+            "gene": "CLDN1",
+            "efeito_deltaLog2": 2.1804807683035707,
+            "t_mod": 11.180429040986628,
+            "p": 4.236151219352355e-11,
+            "q": 2.5007412698243397e-07
+          },
+          {
+            "gene": "ALOX15",
+            "efeito_deltaLog2": 1.3372782059464283,
+            "t_mod": 10.51123995299807,
+            "p": 1.49170882769259e-10,
+            "q": 6.604540834608942e-07
+          },
+          {
+            "gene": "MSLN",
+            "efeito_deltaLog2": 1.6356630506249994,
+            "t_mod": 9.831699920344871,
+            "p": 5.657455103497287e-10,
+            "q": 2.003870597658739e-06
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 3,
+          "df_residual": 20.0,
+          "d0": 4.452052558002805,
+          "d0_infinite": false,
+          "s0_sq": 0.010371011361566438,
+          "df_total": 24.452052558002805,
+          "c_var": 0.26785714285714285
+        }
+      },
+      "gse131835_vat_CWL_vs_CWS_ajustado_idade_sexo": {
+        "n_genes": 17710,
+        "n_p_lt_005": 1719,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 1.285140471537861e-05,
+        "min_q": 0.2275983775093552,
+        "top5": [
+          {
+            "gene": "DDRGK1",
+            "efeito_deltaLog2": 0.31017111522047247,
+            "t_mod": 5.545108484346962,
+            "p": 1.285140471537861e-05,
+            "q": 0.2275983775093552
+          },
+          {
+            "gene": "GIMAP8",
+            "efeito_deltaLog2": 0.3479972302892691,
+            "t_mod": 5.041893780101882,
+            "p": 4.3858731840424476e-05,
+            "q": 0.3383410712658386
+          },
+          {
+            "gene": "PLK2",
+            "efeito_deltaLog2": 0.3675211970399652,
+            "t_mod": 4.933125188710589,
+            "p": 5.731356373786086e-05,
+            "q": 0.3383410712658386
+          },
+          {
+            "gene": "CLEC14A",
+            "efeito_deltaLog2": 0.2649047437320695,
+            "t_mod": 4.765414138723866,
+            "p": 8.668001944551245e-05,
+            "q": 0.3837757860950064
+          },
+          {
+            "gene": "PTGER2",
+            "efeito_deltaLog2": 0.21724347890657397,
+            "t_mod": 4.389925707454646,
+            "p": 0.00021952413790150252,
+            "q": 0.44158880033944176
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 5,
+          "df_residual": 18.0,
+          "d0": 4.653489884024454,
+          "d0_infinite": false,
+          "s0_sq": 0.010092103667584843,
+          "df_total": 22.653489884024452,
+          "c_var": 0.38472143596256014
+        }
+      },
+      "gse131835_vat_CWL_vs_CONTROL_ajustado_idade_sexo": {
+        "n_genes": 17710,
+        "n_p_lt_005": 3408,
+        "n_q_lt_010_qualquer_efeito": 1133,
+        "n_q_lt_005_qualquer_efeito": 523,
+        "n_detectavel_q010_ef05": 293,
+        "n_detectavel_q005_ef05": 221,
+        "n_up_detectavel_q010": 205,
+        "n_down_detectavel_q010": 88,
+        "min_p": 4.964241688949887e-14,
+        "min_q": 8.79167203113025e-10,
+        "top5": [
+          {
+            "gene": "ITLN1",
+            "efeito_deltaLog2": 3.098039750716048,
+            "t_mod": 16.347544876905065,
+            "p": 4.964241688949887e-14,
+            "q": 8.79167203113025e-10
+          },
+          {
+            "gene": "IGFBP2",
+            "efeito_deltaLog2": 0.7208711221085434,
+            "t_mod": 9.614149380535277,
+            "p": 1.8517314008917685e-09,
+            "q": 1.639708155489661e-05
+          },
+          {
+            "gene": "LMO3",
+            "efeito_deltaLog2": -1.0406192905027967,
+            "t_mod": -8.93983416458259,
+            "p": 6.9128885129871455e-09,
+            "q": 4.080908518833411e-05
+          },
+          {
+            "gene": "OGN",
+            "efeito_deltaLog2": 1.5514183147936966,
+            "t_mod": 8.224387990686747,
+            "p": 2.9826201702962814e-08,
+            "q": 0.00013205550803986786
+          },
+          {
+            "gene": "ALOX15",
+            "efeito_deltaLog2": 1.2810496412665546,
+            "t_mod": 7.61640985947883,
+            "p": 1.0898488190118915e-07,
+            "q": 0.0003333419462430109
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 5,
+          "df_residual": 18.0,
+          "d0": 4.653489884024454,
+          "d0_infinite": false,
+          "s0_sq": 0.010092103667584843,
+          "df_total": 22.653489884024452,
+          "c_var": 0.5754505358091875
+        }
+      },
+      "gse131835_vat_CWS_vs_CONTROL_ajustado_idade_sexo": {
+        "n_genes": 17710,
+        "n_p_lt_005": 2743,
+        "n_q_lt_010_qualquer_efeito": 995,
+        "n_q_lt_005_qualquer_efeito": 599,
+        "n_detectavel_q010_ef05": 202,
+        "n_detectavel_q005_ef05": 174,
+        "n_up_detectavel_q010": 150,
+        "n_down_detectavel_q010": 52,
+        "min_p": 1.823973366944561e-16,
+        "min_q": 3.2302568328588174e-12,
+        "top5": [
+          {
+            "gene": "ITLN1",
+            "efeito_deltaLog2": 3.045628104541056,
+            "t_mod": 21.266943695952722,
+            "p": 1.823973366944561e-16,
+            "q": 3.2302568328588174e-12
+          },
+          {
+            "gene": "OGN",
+            "efeito_deltaLog2": 1.5753634659764637,
+            "t_mod": 11.051420483909144,
+            "p": 1.3444336487834784e-10,
+            "q": 1.1904959959977701e-06
+          },
+          {
+            "gene": "IGFBP2",
+            "efeito_deltaLog2": 0.6089750507256231,
+            "t_mod": 10.747696530583562,
+            "p": 2.2937591131202875e-10,
+            "q": 1.3540824631120096e-06
+          },
+          {
+            "gene": "CLDN1",
+            "efeito_deltaLog2": 2.0694193291038654,
+            "t_mod": 10.13236283738199,
+            "p": 6.99299264054628e-10,
+            "q": 3.0961474916018655e-06
+          },
+          {
+            "gene": "ALOX15",
+            "efeito_deltaLog2": 1.2540410495775691,
+            "t_mod": 9.866400890668581,
+            "p": 1.1479892246904742e-09,
+            "q": 3.6366949656886743e-06
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 5,
+          "df_residual": 18.0,
+          "d0": 4.653489884024454,
+          "d0_infinite": false,
+          "s0_sq": 0.010092103667584843,
+          "df_total": 22.653489884024452,
+          "c_var": 0.328611444023197
+        }
+      },
+      "gse131835_vat_CWL_vs_CWS_sens_S1_sem_ambiguo": {
+        "n_genes": 17710,
+        "n_p_lt_005": 1346,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 7.944373720007001e-05,
+        "min_q": 0.64691877344464,
+        "top5": [
+          {
+            "gene": "ZBTB16",
+            "efeito_deltaLog2": -0.5526604339583343,
+            "t_mod": -4.767328874850388,
+            "p": 7.944373720007001e-05,
+            "q": 0.64691877344464
+          },
+          {
+            "gene": "PFDN5",
+            "efeito_deltaLog2": 0.25266326412499884,
+            "t_mod": 4.263025047737736,
+            "p": 0.000282448687063722,
+            "q": 0.64691877344464
+          },
+          {
+            "gene": "RPL23",
+            "efeito_deltaLog2": 0.30872537224999874,
+            "t_mod": 4.2501993546681485,
+            "p": 0.00029170252474554185,
+            "q": 0.64691877344464
+          },
+          {
+            "gene": "RBPMS2",
+            "efeito_deltaLog2": -0.3275020661250003,
+            "t_mod": -4.241915756822181,
+            "p": 0.00029783903164117925,
+            "q": 0.64691877344464
+          },
+          {
+            "gene": "SHC1",
+            "efeito_deltaLog2": -0.165017295708334,
+            "t_mod": -4.219159108040247,
+            "p": 0.00031536664962613395,
+            "q": 0.64691877344464
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 22,
+          "rank": 3,
+          "df_residual": 19.0,
+          "d0": 4.436608731937044,
+          "d0_infinite": false,
+          "s0_sq": 0.010652977649262634,
+          "df_total": 23.436608731937042,
+          "c_var": 0.29166666666666663
+        }
+      },
+      "gse131835_vat_CWS_vs_CONTROL_sens_S1_sem_ambiguo": {
+        "n_genes": 17710,
+        "n_p_lt_005": 2792,
+        "n_q_lt_010_qualquer_efeito": 977,
+        "n_q_lt_005_qualquer_efeito": 610,
+        "n_detectavel_q010_ef05": 190,
+        "n_detectavel_q005_ef05": 172,
+        "n_up_detectavel_q010": 150,
+        "n_down_detectavel_q010": 40,
+        "min_p": 7.575313245562973e-17,
+        "min_q": 1.3415879757892026e-12,
+        "top5": [
+          {
+            "gene": "ITLN1",
+            "efeito_deltaLog2": 3.141255056166667,
+            "t_mod": 21.31498312789031,
+            "p": 7.575313245562973e-17,
+            "q": 1.3415879757892026e-12
+          },
+          {
+            "gene": "OGN",
+            "efeito_deltaLog2": 1.6024777746250014,
+            "t_mod": 11.98026467922494,
+            "p": 1.778075164215423e-11,
+            "q": 1.574485557912757e-07
+          },
+          {
+            "gene": "CLDN1",
+            "efeito_deltaLog2": 2.1274968360416673,
+            "t_mod": 10.411286361995844,
+            "p": 2.8910671638043436e-10,
+            "q": 1.7066933156991642e-06
+          },
+          {
+            "gene": "ALOX15",
+            "efeito_deltaLog2": 1.3107548588750004,
+            "t_mod": 9.76055052836619,
+            "p": 9.990723117345042e-10,
+            "q": 4.423392660204517e-06
+          },
+          {
+            "gene": "SMOC1",
+            "efeito_deltaLog2": -0.6689441486249997,
+            "t_mod": -9.284387153562205,
+            "p": 2.5590721022131215e-09,
+            "q": 8.941433382722939e-06
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 22,
+          "rank": 3,
+          "df_residual": 19.0,
+          "d0": 4.436608731937044,
+          "d0_infinite": false,
+          "s0_sq": 0.010652977649262634,
+          "df_total": 23.436608731937042,
+          "c_var": 0.29166666666666663
+        }
+      },
+      "gse131835_vat_CWL_vs_CWS_sens_S2_sem_peso88_115": {
+        "n_genes": 17710,
+        "n_p_lt_005": 858,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 0.00042250374361507665,
+        "min_q": 0.9454566601730414,
+        "top5": [
+          {
+            "gene": "RBPMS2",
+            "efeito_deltaLog2": -0.31993863312500037,
+            "t_mod": -4.10610477402476,
+            "p": 0.00042250374361507665,
+            "q": 0.9454566601730414
+          },
+          {
+            "gene": "PLK2",
+            "efeito_deltaLog2": 0.2830299329166662,
+            "t_mod": 3.9910010406236895,
+            "p": 0.0005633680728109176,
+            "q": 0.9454566601730414
+          },
+          {
+            "gene": "MYORG",
+            "efeito_deltaLog2": -0.20007853100000014,
+            "t_mod": -3.8575043456108173,
+            "p": 0.0007857523846039763,
+            "q": 0.9454566601730414
+          },
+          {
+            "gene": "HPF1",
+            "efeito_deltaLog2": 0.1784364556666661,
+            "t_mod": 3.778189914898708,
+            "p": 0.0009568714270201173,
+            "q": 0.9454566601730414
+          },
+          {
+            "gene": "ZBTB16",
+            "efeito_deltaLog2": -0.47843275087500103,
+            "t_mod": -3.75492165355154,
+            "p": 0.001013702748619316,
+            "q": 0.9454566601730414
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 22,
+          "rank": 3,
+          "df_residual": 19.0,
+          "d0": 4.314234048638975,
+          "d0_infinite": false,
+          "s0_sq": 0.010346287284679914,
+          "df_total": 23.314234048638976,
+          "c_var": 0.29166666666666663
+        }
+      },
+      "gse131835_vat_CWS_vs_CONTROL_sens_S2_sem_peso88_115": {
+        "n_genes": 17710,
+        "n_p_lt_005": 2924,
+        "n_q_lt_010_qualquer_efeito": 1094,
+        "n_q_lt_005_qualquer_efeito": 700,
+        "n_detectavel_q010_ef05": 219,
+        "n_detectavel_q005_ef05": 196,
+        "n_up_detectavel_q010": 167,
+        "n_down_detectavel_q010": 52,
+        "min_p": 7.789203157108647e-17,
+        "min_q": 1.3794678791239412e-12,
+        "top5": [
+          {
+            "gene": "ITLN1",
+            "efeito_deltaLog2": 3.1928207987500006,
+            "t_mod": 21.412082368665207,
+            "p": 7.789203157108647e-17,
+            "q": 1.3794678791239412e-12
+          },
+          {
+            "gene": "OGN",
+            "efeito_deltaLog2": 1.627430324375001,
+            "t_mod": 12.003829722161166,
+            "p": 1.8325645094631526e-11,
+            "q": 1.6227358731296216e-07
+          },
+          {
+            "gene": "CLDN1",
+            "efeito_deltaLog2": 2.1688326197916674,
+            "t_mod": 10.417087051154576,
+            "p": 3.0296025904329084e-10,
+            "q": 1.7884753958855601e-06
+          },
+          {
+            "gene": "ALOX15",
+            "efeito_deltaLog2": 1.3614616943750004,
+            "t_mod": 10.103425489600937,
+            "p": 5.457412372500327e-10,
+            "q": 2.41626932792452e-06
+          },
+          {
+            "gene": "MSLN",
+            "efeito_deltaLog2": 1.6771403991250002,
+            "t_mod": 9.57418162109508,
+            "p": 1.5137515426765543e-09,
+            "q": 5.3617079641603556e-06
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 22,
+          "rank": 3,
+          "df_residual": 19.0,
+          "d0": 4.314234048638975,
+          "d0_infinite": false,
+          "s0_sq": 0.010346287284679914,
+          "df_total": 23.314234048638976,
+          "c_var": 0.29166666666666663
+        }
+      },
+      "gse131835_vat_CWL_vs_CWS_sens_S3_imc_88kg": {
+        "n_genes": 17710,
+        "n_p_lt_005": 1895,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 9.820072021175212e-06,
+        "min_q": 0.173913475495013,
+        "top5": [
+          {
+            "gene": "DDRGK1",
+            "efeito_deltaLog2": 0.3173100411046671,
+            "t_mod": 5.720208660330079,
+            "p": 9.820072021175212e-06,
+            "q": 0.173913475495013
+          },
+          {
+            "gene": "GIMAP8",
+            "efeito_deltaLog2": 0.3530577397951383,
+            "t_mod": 5.036338134593145,
+            "p": 4.9873195188593934e-05,
+            "q": 0.33780304031577557
+          },
+          {
+            "gene": "CLEC14A",
+            "efeito_deltaLog2": 0.27063357275952926,
+            "t_mod": 4.845415435350706,
+            "p": 7.900757222344548e-05,
+            "q": 0.33780304031577557
+          },
+          {
+            "gene": "PLK2",
+            "efeito_deltaLog2": 0.36932667498275584,
+            "t_mod": 4.830993810681206,
+            "p": 8.180834869560708e-05,
+            "q": 0.33780304031577557
+          },
+          {
+            "gene": "FCN1",
+            "efeito_deltaLog2": 0.4002818455888828,
+            "t_mod": 4.767541960863657,
+            "p": 9.537070590507498e-05,
+            "q": 0.33780304031577557
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 6,
+          "df_residual": 17.0,
+          "d0": 4.742023146669594,
+          "d0_infinite": false,
+          "s0_sq": 0.010114349969812178,
+          "df_total": 21.742023146669595,
+          "c_var": 0.3886183034538343
+        }
+      },
+      "gse131835_vat_CWL_vs_CWS_sens_S3_imc_115kg": {
+        "n_genes": 17710,
+        "n_p_lt_005": 1824,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 1.3684368975494645e-05,
+        "min_q": 0.24235017455601016,
+        "top5": [
+          {
+            "gene": "DDRGK1",
+            "efeito_deltaLog2": 0.3162531959070688,
+            "t_mod": 5.57927987681655,
+            "p": 1.3684368975494645e-05,
+            "q": 0.24235017455601016
+          },
+          {
+            "gene": "GIMAP8",
+            "efeito_deltaLog2": 0.3534485241381689,
+            "t_mod": 5.016090389166303,
+            "p": 5.2377615814817166e-05,
+            "q": 0.3934613006976567
+          },
+          {
+            "gene": "PLK2",
+            "efeito_deltaLog2": 0.3671373759720694,
+            "t_mod": 4.7840993454165055,
+            "p": 9.165252520535852e-05,
+            "q": 0.3934613006976567
+          },
+          {
+            "gene": "CLEC14A",
+            "efeito_deltaLog2": 0.2698450757149954,
+            "t_mod": 4.761725344954475,
+            "p": 9.674880556711059e-05,
+            "q": 0.3934613006976567
+          },
+          {
+            "gene": "FCN1",
+            "efeito_deltaLog2": 0.40251356232711216,
+            "t_mod": 4.665863821973224,
+            "p": 0.00012202359256477858,
+            "q": 0.3934613006976567
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 6,
+          "df_residual": 17.0,
+          "d0": 4.739591117253623,
+          "d0_infinite": false,
+          "s0_sq": 0.010139276905096303,
+          "df_total": 21.739591117253624,
+          "c_var": 0.3904662810296281
+        }
+      },
+      "gse131835_sat_CWL_vs_CWS_primario": {
+        "n_genes": 17710,
+        "n_p_lt_005": 1027,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 9.282561459271235e-05,
+        "min_q": 0.7693869352435043,
+        "top5": [
+          {
+            "gene": "ASB8",
+            "efeito_deltaLog2": -0.1648602491964286,
+            "t_mod": -4.6456357083357585,
+            "p": 9.282561459271235e-05,
+            "q": 0.7693869352435043
+          },
+          {
+            "gene": "POTEJ",
+            "efeito_deltaLog2": -0.26574838001785706,
+            "t_mod": -4.285859464471331,
+            "p": 0.00023601159021629698,
+            "q": 0.7693869352435043
+          },
+          {
+            "gene": "SH3RF1",
+            "efeito_deltaLog2": -0.3271272634464286,
+            "t_mod": -4.1419123463854755,
+            "p": 0.00034240457904159845,
+            "q": 0.7693869352435043
+          },
+          {
+            "gene": "CD63",
+            "efeito_deltaLog2": 0.21190455694642862,
+            "t_mod": 4.097883812015872,
+            "p": 0.0003835888370465041,
+            "q": 0.7693869352435043
+          },
+          {
+            "gene": "COPS8",
+            "efeito_deltaLog2": -0.16171788507142848,
+            "t_mod": -4.078284356208681,
+            "p": 0.0004034647844207919,
+            "q": 0.7693869352435043
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 3,
+          "df_residual": 20.0,
+          "d0": 5.064843420008723,
+          "d0_infinite": false,
+          "s0_sq": 0.010511460530366902,
+          "df_total": 25.06484342000872,
+          "c_var": 0.26785714285714285
+        }
+      },
+      "gse131835_sat_CWL_vs_CONTROL_primario": {
+        "n_genes": 17710,
+        "n_p_lt_005": 1256,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 9.69994894348772e-06,
+        "min_q": 0.1597764776082587,
+        "top5": [
+          {
+            "gene": "MPPED2",
+            "efeito_deltaLog2": -0.22212199899999996,
+            "t_mod": -5.519348035613729,
+            "p": 9.69994894348772e-06,
+            "q": 0.1597764776082587
+          },
+          {
+            "gene": "ASB8",
+            "efeito_deltaLog2": -0.18094868900000005,
+            "t_mod": -5.277961912157902,
+            "p": 1.8043645127979524e-05,
+            "q": 0.1597764776082587
+          },
+          {
+            "gene": "YPEL2",
+            "efeito_deltaLog2": -0.3198774541249998,
+            "t_mod": -4.961424284828257,
+            "p": 4.09068103231844e-05,
+            "q": 0.24072711831116664
+          },
+          {
+            "gene": "CIART",
+            "efeito_deltaLog2": -0.4963962114999999,
+            "t_mod": -4.709287259872839,
+            "p": 7.868592009278545e-05,
+            "q": 0.24072711831116664
+          },
+          {
+            "gene": "C2CD2",
+            "efeito_deltaLog2": -0.35050117237499956,
+            "t_mod": -4.7084309332824645,
+            "p": 7.886104885332479e-05,
+            "q": 0.24072711831116664
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 3,
+          "df_residual": 20.0,
+          "d0": 5.064843420008723,
+          "d0_infinite": false,
+          "s0_sq": 0.010511460530366902,
+          "df_total": 25.06484342000872,
+          "c_var": 0.25
+        }
+      },
+      "gse131835_sat_CWS_vs_CONTROL_primario": {
+        "n_genes": 17710,
+        "n_p_lt_005": 510,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 0.00033529278773890465,
+        "min_q": 0.999730919549214,
+        "top5": [
+          {
+            "gene": "SERTAD4",
+            "efeito_deltaLog2": -0.1753839768571428,
+            "t_mod": -4.150043436372513,
+            "p": 0.00033529278773890465,
+            "q": 0.999730919549214
+          },
+          {
+            "gene": "EYA4",
+            "efeito_deltaLog2": 0.3343363817857141,
+            "t_mod": 3.9492428882024533,
+            "p": 0.0005622609467292004,
+            "q": 0.999730919549214
+          },
+          {
+            "gene": "TGFBR1",
+            "efeito_deltaLog2": -0.1984520248392857,
+            "t_mod": -3.905325090831529,
+            "p": 0.0006292898293114479,
+            "q": 0.999730919549214
+          },
+          {
+            "gene": "KMT5B",
+            "efeito_deltaLog2": -0.20112367107142837,
+            "t_mod": -3.788344304075918,
+            "p": 0.0008486473408666811,
+            "q": 0.999730919549214
+          },
+          {
+            "gene": "DSP",
+            "efeito_deltaLog2": -0.19604300553571427,
+            "t_mod": -3.7251907117097725,
+            "p": 0.0009967048048153517,
+            "q": 0.999730919549214
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 3,
+          "df_residual": 20.0,
+          "d0": 5.064843420008723,
+          "d0_infinite": false,
+          "s0_sq": 0.010511460530366902,
+          "df_total": 25.06484342000872,
+          "c_var": 0.26785714285714285
+        }
+      },
+      "gse131835_sat_CWL_vs_CWS_ajustado_idade_sexo": {
+        "n_genes": 17710,
+        "n_p_lt_005": 1418,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 6.029492247970361e-06,
+        "min_q": 0.10678230771155509,
+        "top5": [
+          {
+            "gene": "TMEM50A",
+            "efeito_deltaLog2": 0.3165882818778263,
+            "t_mod": 5.824631316697007,
+            "p": 6.029492247970361e-06,
+            "q": 0.10678230771155509
+          },
+          {
+            "gene": "SSR2",
+            "efeito_deltaLog2": 0.25860903341488317,
+            "t_mod": 5.218460790824496,
+            "p": 2.663902523303491e-05,
+            "q": 0.23588856843852413
+          },
+          {
+            "gene": "SPARCL1",
+            "efeito_deltaLog2": 0.35984602680099265,
+            "t_mod": 4.942064809838431,
+            "p": 5.2914455482884864e-05,
+            "q": 0.31237166886729695
+          },
+          {
+            "gene": "CD63",
+            "efeito_deltaLog2": 0.275192966158615,
+            "t_mod": 4.605851196630381,
+            "p": 0.0001224920138931505,
+            "q": 0.4009827342953615
+          },
+          {
+            "gene": "SEPTIN7",
+            "efeito_deltaLog2": 0.3434314585548792,
+            "t_mod": 4.580893247439094,
+            "p": 0.0001303822446959022,
+            "q": 0.4009827342953615
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 5,
+          "df_residual": 18.0,
+          "d0": 5.153147000385255,
+          "d0_infinite": false,
+          "s0_sq": 0.010392767950655381,
+          "df_total": 23.153147000385253,
+          "c_var": 0.38472143596256014
+        }
+      },
+      "gse131835_sat_CWL_vs_CONTROL_ajustado_idade_sexo": {
+        "n_genes": 17710,
+        "n_p_lt_005": 1369,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 9.249470962043193e-05,
+        "min_q": 0.5462664547322473,
+        "top5": [
+          {
+            "gene": "TMEM50A",
+            "efeito_deltaLog2": 0.31364241429006334,
+            "t_mod": 4.718213471967141,
+            "p": 9.249470962043193e-05,
+            "q": 0.5462664547322473
+          },
+          {
+            "gene": "MAPK10",
+            "efeito_deltaLog2": -0.48436366467879766,
+            "t_mod": -4.680501766101904,
+            "p": 0.00010163580361773419,
+            "q": 0.5462664547322473
+          },
+          {
+            "gene": "RBBP6",
+            "efeito_deltaLog2": -0.2755528695083094,
+            "t_mod": -4.615229458823057,
+            "p": 0.00011965247318482442,
+            "q": 0.5462664547322473
+          },
+          {
+            "gene": "DBR1",
+            "efeito_deltaLog2": -0.23221266751055503,
+            "t_mod": -4.586501685257186,
+            "p": 0.00012856593780328265,
+            "q": 0.5462664547322473
+          },
+          {
+            "gene": "SPARCL1",
+            "efeito_deltaLog2": 0.3929115033635968,
+            "t_mod": 4.412204788809634,
+            "p": 0.00019884630324263296,
+            "q": 0.5462664547322473
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 5,
+          "df_residual": 18.0,
+          "d0": 5.153147000385255,
+          "d0_infinite": false,
+          "s0_sq": 0.010392767950655381,
+          "df_total": 23.153147000385253,
+          "c_var": 0.5754505358091875
+        }
+      },
+      "gse131835_sat_CWS_vs_CONTROL_ajustado_idade_sexo": {
+        "n_genes": 17710,
+        "n_p_lt_005": 584,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 0.001129870693608211,
+        "min_q": 0.9999557300179275,
+        "top5": [
+          {
+            "gene": "NASP",
+            "efeito_deltaLog2": 0.19097042366714712,
+            "t_mod": 3.714658618225814,
+            "p": 0.001129870693608211,
+            "q": 0.9999557300179275
+          },
+          {
+            "gene": "KMT5B",
+            "efeito_deltaLog2": -0.2080388942385205,
+            "t_mod": -3.6813221176837034,
+            "p": 0.001226697399835993,
+            "q": 0.9999557300179275
+          },
+          {
+            "gene": "METTL15",
+            "efeito_deltaLog2": -0.2943901011522049,
+            "t_mod": -3.631645826596744,
+            "p": 0.0013862912370113708,
+            "q": 0.9999557300179275
+          },
+          {
+            "gene": "S100A8",
+            "efeito_deltaLog2": 0.8965060724160101,
+            "t_mod": 3.6088495473339135,
+            "p": 0.0014661887683942777,
+            "q": 0.9999557300179275
+          },
+          {
+            "gene": "PWWP3A",
+            "efeito_deltaLog2": -0.2261479511703257,
+            "t_mod": -3.5898662482076684,
+            "p": 0.0015361544740451266,
+            "q": 0.9999557300179275
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 5,
+          "df_residual": 18.0,
+          "d0": 5.153147000385255,
+          "d0_infinite": false,
+          "s0_sq": 0.010392767950655381,
+          "df_total": 23.153147000385253,
+          "c_var": 0.328611444023197
+        }
+      },
+      "gse131835_sat_CWL_vs_CWS_sens_S1_sem_ambiguo": {
+        "n_genes": 17710,
+        "n_p_lt_005": 1091,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 8.554803148319347e-05,
+        "min_q": 0.7565917958389731,
+        "top5": [
+          {
+            "gene": "HYAL1",
+            "efeito_deltaLog2": -0.20614619287500036,
+            "t_mod": -4.71274665572473,
+            "p": 8.554803148319347e-05,
+            "q": 0.7565917958389731
+          },
+          {
+            "gene": "CD63",
+            "efeito_deltaLog2": 0.24028504420833174,
+            "t_mod": 4.6781215146790975,
+            "p": 9.343585577514444e-05,
+            "q": 0.7565917958389731
+          },
+          {
+            "gene": "ASB8",
+            "efeito_deltaLog2": -0.17069931812500094,
+            "t_mod": -4.518506309945538,
+            "p": 0.0001403278178325312,
+            "q": 0.7565917958389731
+          },
+          {
+            "gene": "COPS8",
+            "efeito_deltaLog2": -0.17548060016666733,
+            "t_mod": -4.252295532056433,
+            "p": 0.0002764009718400741,
+            "q": 0.7565917958389731
+          },
+          {
+            "gene": "POTEJ",
+            "efeito_deltaLog2": -0.2760767338750001,
+            "t_mod": -4.200037128408753,
+            "p": 0.0003156719024866353,
+            "q": 0.7565917958389731
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 22,
+          "rank": 3,
+          "df_residual": 19.0,
+          "d0": 5.079077368195681,
+          "d0_infinite": false,
+          "s0_sq": 0.010759850807556506,
+          "df_total": 24.07907736819568,
+          "c_var": 0.29166666666666663
+        }
+      },
+      "gse131835_sat_CWS_vs_CONTROL_sens_S1_sem_ambiguo": {
+        "n_genes": 17710,
+        "n_p_lt_005": 670,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 0.00014300196859645916,
+        "min_q": 0.9998130168023437,
+        "top5": [
+          {
+            "gene": "TGFBR1",
+            "efeito_deltaLog2": -0.22694590812499948,
+            "t_mod": -4.511098224380289,
+            "p": 0.00014300196859645916,
+            "q": 0.9998130168023437
+          },
+          {
+            "gene": "DSP",
+            "efeito_deltaLog2": -0.2225950070833334,
+            "t_mod": -4.2084585765896465,
+            "p": 0.00030898776060866295,
+            "q": 0.9998130168023437
+          },
+          {
+            "gene": "SERTAD4",
+            "efeito_deltaLog2": -0.18334820949999991,
+            "t_mod": -4.090430099910502,
+            "p": 0.0004169448703671341,
+            "q": 0.9998130168023437
+          },
+          {
+            "gene": "KMT5B",
+            "efeito_deltaLog2": -0.22154902433333268,
+            "t_mod": -4.045186387630995,
+            "p": 0.0004676050073928722,
+            "q": 0.9998130168023437
+          },
+          {
+            "gene": "DUSP4",
+            "efeito_deltaLog2": -0.36057163004166615,
+            "t_mod": -3.905688892046541,
+            "p": 0.000665352666339253,
+            "q": 0.9998130168023437
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 22,
+          "rank": 3,
+          "df_residual": 19.0,
+          "d0": 5.079077368195681,
+          "d0_infinite": false,
+          "s0_sq": 0.010759850807556506,
+          "df_total": 24.07907736819568,
+          "c_var": 0.29166666666666663
+        }
+      },
+      "gse131835_sat_CWL_vs_CWS_sens_S2_sem_peso88_115": {
+        "n_genes": 17710,
+        "n_p_lt_005": 931,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 0.00018966642564266918,
+        "min_q": 0.9242800400529045,
+        "top5": [
+          {
+            "gene": "GPR3",
+            "efeito_deltaLog2": -0.1911574447916667,
+            "t_mod": -4.402542947673216,
+            "p": 0.00018966642564266918,
+            "q": 0.9242800400529045
+          },
+          {
+            "gene": "ASB8",
+            "efeito_deltaLog2": -0.16228128245833395,
+            "t_mod": -4.298534164144624,
+            "p": 0.00024708111192477177,
+            "q": 0.9242800400529045
+          },
+          {
+            "gene": "SEPTIN7",
+            "efeito_deltaLog2": 0.28997935462499846,
+            "t_mod": 4.281237912571896,
+            "p": 0.00025818274482633296,
+            "q": 0.9242800400529045
+          },
+          {
+            "gene": "COPS8",
+            "efeito_deltaLog2": -0.17368623200000077,
+            "t_mod": -4.198369979162848,
+            "p": 0.0003186531916845271,
+            "q": 0.9242800400529045
+          },
+          {
+            "gene": "CD63",
+            "efeito_deltaLog2": 0.2255953289583319,
+            "t_mod": 4.15969509045893,
+            "p": 0.0003515047052234956,
+            "q": 0.9242800400529045
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 22,
+          "rank": 3,
+          "df_residual": 19.0,
+          "d0": 5.007308272394725,
+          "d0_infinite": false,
+          "s0_sq": 0.010582562322015475,
+          "df_total": 24.007308272394724,
+          "c_var": 0.29166666666666663
+        }
+      },
+      "gse131835_sat_CWS_vs_CONTROL_sens_S2_sem_peso88_115": {
+        "n_genes": 17710,
+        "n_p_lt_005": 390,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 0.000796885034733394,
+        "min_q": 0.9999834328418975,
+        "top5": [
+          {
+            "gene": "SERTAD4",
+            "efeito_deltaLog2": -0.1725310619999999,
+            "t_mod": -3.8357139285009465,
+            "p": 0.000796885034733394,
+            "q": 0.9999834328418975
+          },
+          {
+            "gene": "DSP",
+            "efeito_deltaLog2": -0.21049729750000007,
+            "t_mod": -3.8184467759085194,
+            "p": 0.000832227718370816,
+            "q": 0.9999834328418975
+          },
+          {
+            "gene": "EYA4",
+            "efeito_deltaLog2": 0.34162490408333346,
+            "t_mod": 3.7916794745120184,
+            "p": 0.0008900888087465095,
+            "q": 0.9999834328418975
+          },
+          {
+            "gene": "KMT5B",
+            "efeito_deltaLog2": -0.20767600591666602,
+            "t_mod": -3.683121338330522,
+            "p": 0.0011681312007299233,
+            "q": 0.9999834328418975
+          },
+          {
+            "gene": "CCR9",
+            "efeito_deltaLog2": -0.11672408454166662,
+            "t_mod": -3.4882525415529853,
+            "p": 0.0018960631897010764,
+            "q": 0.9999834328418975
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 22,
+          "rank": 3,
+          "df_residual": 19.0,
+          "d0": 5.007308272394725,
+          "d0_infinite": false,
+          "s0_sq": 0.010582562322015475,
+          "df_total": 24.007308272394724,
+          "c_var": 0.29166666666666663
+        }
+      },
+      "gse131835_sat_CWL_vs_CWS_sens_S3_imc_88kg": {
+        "n_genes": 17710,
+        "n_p_lt_005": 1652,
+        "n_q_lt_010_qualquer_efeito": 1,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 4.834460363857524e-06,
+        "min_q": 0.08561829304391674,
+        "top5": [
+          {
+            "gene": "TMEM50A",
+            "efeito_deltaLog2": 0.3228349212850743,
+            "t_mod": 5.952389860453649,
+            "p": 4.834460363857524e-06,
+            "q": 0.08561829304391674
+          },
+          {
+            "gene": "SSR2",
+            "efeito_deltaLog2": 0.25507811117440404,
+            "t_mod": 5.057354589592458,
+            "p": 4.2215847668875774e-05,
+            "q": 0.262513405320918
+          },
+          {
+            "gene": "SPARCL1",
+            "efeito_deltaLog2": 0.34890330775357103,
+            "t_mod": 4.929525122048589,
+            "p": 5.781314354801626e-05,
+            "q": 0.262513405320918
+          },
+          {
+            "gene": "NUAK1",
+            "efeito_deltaLog2": 0.3806111631910718,
+            "t_mod": 4.900217825462673,
+            "p": 6.214210987309447e-05,
+            "q": 0.262513405320918
+          },
+          {
+            "gene": "SERPINE3",
+            "efeito_deltaLog2": -0.31147951573749616,
+            "t_mod": -4.7811732153709485,
+            "p": 8.335652078706689e-05,
+            "q": 0.262513405320918
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 6,
+          "df_residual": 17.0,
+          "d0": 5.655099261756149,
+          "d0_infinite": false,
+          "s0_sq": 0.010125021780999558,
+          "df_total": 22.65509926175615,
+          "c_var": 0.3886183034538343
+        }
+      },
+      "gse131835_sat_CWL_vs_CWS_sens_S3_imc_115kg": {
+        "n_genes": 17710,
+        "n_p_lt_005": 1657,
+        "n_q_lt_010_qualquer_efeito": 1,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 4.091719345746609e-06,
+        "min_q": 0.07246434961317244,
+        "top5": [
+          {
+            "gene": "TMEM50A",
+            "efeito_deltaLog2": 0.3251164756377465,
+            "t_mod": 6.026024105414285,
+            "p": 4.091719345746609e-06,
+            "q": 0.07246434961317244
+          },
+          {
+            "gene": "SSR2",
+            "efeito_deltaLog2": 0.2548294592094691,
+            "t_mod": 5.02816488684625,
+            "p": 4.560017048193129e-05,
+            "q": 0.23311555659508718
+          },
+          {
+            "gene": "NUAK1",
+            "efeito_deltaLog2": 0.38695787280049143,
+            "t_mod": 4.960311361413422,
+            "p": 5.3873477496852134e-05,
+            "q": 0.23311555659508718
+          },
+          {
+            "gene": "SERPINE3",
+            "efeito_deltaLog2": -0.31561838515470053,
+            "t_mod": -4.9200873684174935,
+            "p": 5.947709673392387e-05,
+            "q": 0.23311555659508718
+          },
+          {
+            "gene": "SPARCL1",
+            "efeito_deltaLog2": 0.34669959908796955,
+            "t_mod": 4.87896284363712,
+            "p": 6.581466871685127e-05,
+            "q": 0.23311555659508718
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 6,
+          "df_residual": 17.0,
+          "d0": 5.611016877795942,
+          "d0_infinite": false,
+          "s0_sq": 0.010155221767701419,
+          "df_total": 22.61101687779594,
+          "c_var": 0.3904662810296281
+        }
+      },
+      "gse131835_VAT_vs_SAT_pareado_geral": {
+        "n_genes": 17710,
+        "n_p_lt_005": 4595,
+        "n_q_lt_010_qualquer_efeito": 3505,
+        "n_q_lt_005_qualquer_efeito": 2756,
+        "n_detectavel_q010_ef05": 123,
+        "n_detectavel_q005_ef05": 122,
+        "n_up_detectavel_q010": 104,
+        "n_down_detectavel_q010": 19,
+        "min_p": 8.61002580575731e-22,
+        "min_q": 1.5248355701996197e-17,
+        "top5": [
+          {
+            "gene": "TBX15",
+            "efeito_VAT_minus_SAT": -1.1040562827826086,
+            "t_mod": -28.338105872376477,
+            "p": 8.61002580575731e-22,
+            "q": 1.5248355701996197e-17
+          },
+          {
+            "gene": "CRNDE",
+            "efeito_VAT_minus_SAT": -1.2603604947173914,
+            "t_mod": -26.944856526333417,
+            "p": 3.2589449079231798e-21,
+            "q": 2.8857957159659755e-17
+          },
+          {
+            "gene": "NRN1",
+            "efeito_VAT_minus_SAT": -0.6877954917608695,
+            "t_mod": -14.612648733701883,
+            "p": 1.9656172130550923e-14,
+            "q": 1.1603693614401894e-10
+          },
+          {
+            "gene": "GJA1",
+            "efeito_VAT_minus_SAT": 0.7633377438043478,
+            "t_mod": 14.185371513713669,
+            "p": 4.0357238524004097e-14,
+            "q": 1.7868167356502813e-10
+          },
+          {
+            "gene": "XG",
+            "efeito_VAT_minus_SAT": -0.7395665910000001,
+            "t_mod": -13.741044938492687,
+            "p": 8.681404615537484e-14,
+            "q": 3.074953514823377e-10
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 23,
+          "rank": 1,
+          "df_residual": 22.0,
+          "d0": 5.31363972019952,
+          "d0_infinite": false,
+          "s0_sq": 0.016881605414251415,
+          "df_total": 27.313639720199518,
+          "c_var": 0.043478260869565216
+        }
+      },
+      "gse131835_VAT_vs_SAT_pareado_CWL": {
+        "n_genes": 17710,
+        "n_p_lt_005": 4161,
+        "n_q_lt_010_qualquer_efeito": 2769,
+        "n_q_lt_005_qualquer_efeito": 2022,
+        "n_detectavel_q010_ef05": 253,
+        "n_detectavel_q005_ef05": 251,
+        "n_up_detectavel_q010": 207,
+        "n_down_detectavel_q010": 46,
+        "min_p": 6.751056773446514e-13,
+        "min_q": 6.9174337250322134e-09,
+        "top5": [
+          {
+            "gene": "CLDN1",
+            "efeito_VAT_minus_SAT": 2.1258949533749996,
+            "t_mod": 25.70157361555223,
+            "p": 6.751056773446514e-13,
+            "q": 6.9174337250322134e-09
+          },
+          {
+            "gene": "ITLN1",
+            "efeito_VAT_minus_SAT": 3.1535970916249996,
+            "t_mod": 25.42112204228672,
+            "p": 7.811895793373477e-13,
+            "q": 6.9174337250322134e-09
+          },
+          {
+            "gene": "RARRES1",
+            "efeito_VAT_minus_SAT": 1.7014990621249995,
+            "t_mod": 24.236230425324248,
+            "p": 1.4729454006317647e-12,
+            "q": 8.695287681729518e-09
+          },
+          {
+            "gene": "TBX15",
+            "efeito_VAT_minus_SAT": -1.0989611778749997,
+            "t_mod": -23.521163247046914,
+            "p": 2.1913836328002946e-12,
+            "q": 9.702351034223305e-09
+          },
+          {
+            "gene": "NR2F1",
+            "efeito_VAT_minus_SAT": 0.9978617383749997,
+            "t_mod": 22.42346942683706,
+            "p": 4.126370663423594e-12,
+            "q": 1.4615604889846371e-08
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 8,
+          "rank": 1,
+          "df_residual": 7.0,
+          "d0": 6.560176281875451,
+          "d0_infinite": false,
+          "s0_sq": 0.015700740910911098,
+          "df_total": 13.560176281875451,
+          "c_var": 0.125
+        }
+      },
+      "gse131835_VAT_vs_SAT_pareado_CWS": {
+        "n_genes": 17710,
+        "n_p_lt_005": 3369,
+        "n_q_lt_010_qualquer_efeito": 2097,
+        "n_q_lt_005_qualquer_efeito": 1564,
+        "n_detectavel_q010_ef05": 214,
+        "n_detectavel_q005_ef05": 214,
+        "n_up_detectavel_q010": 166,
+        "n_down_detectavel_q010": 48,
+        "min_p": 1.9571042685676635e-15,
+        "min_q": 3.466031659633332e-11,
+        "top5": [
+          {
+            "gene": "ITLN1",
+            "efeito_VAT_minus_SAT": 3.1627931785,
+            "t_mod": 38.23668563526198,
+            "p": 1.9571042685676635e-15,
+            "q": 3.466031659633332e-11
+          },
+          {
+            "gene": "CRNDE",
+            "efeito_VAT_minus_SAT": -1.3797895455,
+            "t_mod": -23.1650539791837,
+            "p": 1.8147194022127738e-12,
+            "q": 1.6069340306594113e-08
+          },
+          {
+            "gene": "C7",
+            "efeito_VAT_minus_SAT": 1.6562573406428571,
+            "t_mod": 19.054826611542786,
+            "p": 2.507524969445924e-11,
+            "q": 1.480275573629577e-07
+          },
+          {
+            "gene": "TBX15",
+            "efeito_VAT_minus_SAT": -1.2468322307142858,
+            "t_mod": -17.483197304882005,
+            "p": 7.894103721550354e-11,
+            "q": 3.4951144227164193e-07
+          },
+          {
+            "gene": "UPK3B",
+            "efeito_VAT_minus_SAT": 1.6490294457142856,
+            "t_mod": 15.284517128454382,
+            "p": 4.6535936826149974e-10,
+            "q": 1.4890028720364162e-06
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 7,
+          "rank": 1,
+          "df_residual": 6.0,
+          "d0": 7.84064718690714,
+          "d0_infinite": false,
+          "s0_sq": 0.01707889794208418,
+          "df_total": 13.840647186907141,
+          "c_var": 0.14285714285714285
+        }
+      },
+      "gse131835_VAT_vs_SAT_pareado_CONTROL": {
+        "n_genes": 17710,
+        "n_p_lt_005": 4003,
+        "n_q_lt_010_qualquer_efeito": 2426,
+        "n_q_lt_005_qualquer_efeito": 1575,
+        "n_detectavel_q010_ef05": 147,
+        "n_detectavel_q005_ef05": 146,
+        "n_up_detectavel_q010": 103,
+        "n_down_detectavel_q010": 44,
+        "min_p": 8.644134069577738e-13,
+        "min_q": 1.5308761437222173e-08,
+        "top5": [
+          {
+            "gene": "CRNDE",
+            "efeito_VAT_minus_SAT": -1.2133956588749997,
+            "t_mod": -24.637983681330212,
+            "p": 8.644134069577738e-13,
+            "q": 1.5308761437222173e-08
+          },
+          {
+            "gene": "TBX15",
+            "efeito_VAT_minus_SAT": -0.9842224332499998,
+            "t_mod": -22.301963118158394,
+            "p": 3.304092218787658e-12,
+            "q": 2.925773659736471e-08
+          },
+          {
+            "gene": "EGR1",
+            "efeito_VAT_minus_SAT": 2.227002060125,
+            "t_mod": 20.422931823351828,
+            "p": 1.0743973355330799e-11,
+            "q": 6.342525604096948e-08
+          },
+          {
+            "gene": "DUSP1",
+            "efeito_VAT_minus_SAT": 1.5057652621249997,
+            "t_mod": 17.20312199621868,
+            "p": 1.0500997204979059e-10,
+            "q": 4.649316512504478e-07
+          },
+          {
+            "gene": "FOS",
+            "efeito_VAT_minus_SAT": 1.2742155083749998,
+            "t_mod": 16.229926113527316,
+            "p": 2.260970727213736e-10,
+            "q": 6.485795172464876e-07
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 8,
+          "rank": 1,
+          "df_residual": 7.0,
+          "d0": 6.776685218040733,
+          "d0_infinite": false,
+          "s0_sq": 0.014938366423247569,
+          "df_total": 13.776685218040733,
+          "c_var": 0.125
+        }
+      },
+      "gse131835_interacao_deposito_CWL_vs_CWS": {
+        "n_genes": 17710,
+        "n_p_lt_005": 680,
+        "n_q_lt_010_qualquer_efeito": 0,
+        "n_q_lt_005_qualquer_efeito": 0,
+        "n_detectavel_q010_ef05": 0,
+        "n_detectavel_q005_ef05": 0,
+        "n_up_detectavel_q010": 0,
+        "n_down_detectavel_q010": 0,
+        "min_p": 0.00029970867207333767,
+        "min_q": 0.9997574464161648,
+        "top5": [
+          {
+            "gene": "SPATA41",
+            "efeito_interacao_CWL_minus_CWS": -0.2867762240357143,
+            "t_mod": -4.3596360337582984,
+            "p": 0.00029970867207333767,
+            "q": 0.9997574464161648
+          },
+          {
+            "gene": "ANAPC10",
+            "efeito_interacao_CWL_minus_CWS": 0.30587512878571427,
+            "t_mod": 4.305119234676745,
+            "p": 0.00034053388741908414,
+            "q": 0.9997574464161648
+          },
+          {
+            "gene": "NLE1",
+            "efeito_interacao_CWL_minus_CWS": 0.21559442733928574,
+            "t_mod": 4.2485244381994365,
+            "p": 0.0003888347742105802,
+            "q": 0.9997574464161648
+          },
+          {
+            "gene": "IL1B",
+            "efeito_interacao_CWL_minus_CWS": 0.37870856862500013,
+            "t_mod": 4.246558386109733,
+            "p": 0.0003906309780824331,
+            "q": 0.9997574464161648
+          },
+          {
+            "gene": "MRC2",
+            "efeito_interacao_CWL_minus_CWS": 0.23549836580357153,
+            "t_mod": 4.243133319593813,
+            "p": 0.00039378004951091825,
+            "q": 0.9997574464161648
+          }
+        ],
+        "eb_meta": {
+          "n_genes": 17710,
+          "n_samples": 15,
+          "rank": 2,
+          "df_residual": 13.0,
+          "d0": 7.123861820965697,
+          "d0_infinite": false,
+          "s0_sq": 0.016376674283958927,
+          "df_total": 20.123861820965697,
+          "c_var": 0.26785714285714285
+        }
+      }
+    }
+  },
+  "modulo3": {
+    "n_paineis_nao_avaliaveis": [
+      {
+        "matriz": "GSE133979_musculo",
+        "codigo": "S10_gdf15_gfral",
+        "assinatura": "GDF15-GFRAL",
+        "n_presentes": 2,
+        "n_total": 3
+      },
+      {
+        "matriz": "GSE133979_SAT",
+        "codigo": "S10_gdf15_gfral",
+        "assinatura": "GDF15-GFRAL",
+        "n_presentes": 2,
+        "n_total": 3
+      },
+      {
+        "matriz": "GSE133979_SAT",
+        "codigo": "S11_inervacao_jnm",
+        "assinatura": "Inervacao / JNM / denervacao",
+        "n_presentes": 2,
+        "n_total": 8
+      },
+      {
+        "matriz": "GSE133979_musculo",
+        "codigo": "S13_celulas_b_ig",
+        "assinatura": "Celulas B / plasmocitos / imunoglobulinas",
+        "n_presentes": 2,
+        "n_total": 6
+      }
+    ],
+    "vias_p_mw_lt_005": [
+      {
+        "contraste_id": "GSE133979_musculo|PDAC_vs_CONTROLE",
+        "codigo": "S03_activina_smad_bmp",
+        "assinatura": "Activina/miostatina-SMAD2/3 vs BMP-SMAD1/5/8",
+        "diff_mean": 0.3252388586943128,
+        "p_mw": 0.015114212192566744,
+        "p_perm": 0.011988011988011988,
+        "q_mw_bh": 0.22128848566624906,
+        "p_cov": 0.012387329546625716,
+        "p_S4_infiltrado": 0.0061916624700850235
+      },
+      {
+        "contraste_id": "GSE133979_SAT|PDAC_vs_CONTROLE",
+        "codigo": "S09_citocinas_quimiocinas",
+        "assinatura": "Citocinas / quimiocinas",
+        "diff_mean": -0.5377543509835881,
+        "p_mw": 0.01639173967898141,
+        "p_perm": 0.053946053946053944,
+        "q_mw_bh": 0.22128848566624906,
+        "p_cov": 0.05070556011290197,
+        "p_S4_infiltrado": 0.10960606501591612
+      },
+      {
+        "contraste_id": "GSE131835_VAT|CWL_vs_CWS",
+        "codigo": "S09_citocinas_quimiocinas",
+        "assinatura": "Citocinas / quimiocinas",
+        "diff_mean": 0.6772697973483364,
+        "p_mw": 0.0021756021756021756,
+        "p_perm": 0.001998001998001998,
+        "q_mw_bh": 0.07832167832167833,
+        "p_cov": 0.023151485260961554,
+        "p_S4_infiltrado": 0.007479584981497765
+      },
+      {
+        "contraste_id": "GSE131835_VAT|CWL_vs_CONTROL",
+        "codigo": "S05_lipolise",
+        "assinatura": "Lipolise",
+        "diff_mean": -1.4944214801531142,
+        "p_mw": 0.0001554001554001554,
+        "p_perm": 0.000999000999000999,
+        "q_mw_bh": 0.016783216783216783,
+        "p_cov": 0.010814412832192696,
+        "p_S4_infiltrado": 0.0007410764436711914
+      },
+      {
+        "contraste_id": "GSE131835_VAT|CWL_vs_CONTROL",
+        "codigo": "S06_beta_adrenergico",
+        "assinatura": "Beta-adrenergico / simpatico",
+        "diff_mean": -0.7034086698328147,
+        "p_mw": 0.04988344988344988,
+        "p_perm": 0.029970029970029972,
+        "q_mw_bh": 0.4126790242418624,
+        "p_cov": 0.4349146572549131,
+        "p_S4_infiltrado": 0.19134586393255662
+      },
+      {
+        "contraste_id": "GSE131835_VAT|CWL_vs_CONTROL",
+        "codigo": "S07_browning_termogenese",
+        "assinatura": "Browning / termogenese",
+        "diff_mean": -0.7303072401194779,
+        "p_mw": 0.010411810411810413,
+        "p_perm": 0.01098901098901099,
+        "q_mw_bh": 0.18741258741258743,
+        "p_cov": 0.06973420890427445,
+        "p_S4_infiltrado": 0.24537880276979612
+      },
+      {
+        "contraste_id": "GSE131835_VAT|CWL_vs_CONTROL",
+        "codigo": "S11_inervacao_jnm",
+        "assinatura": "Inervacao / JNM / denervacao",
+        "diff_mean": 0.5560181902532962,
+        "p_mw": 0.010411810411810413,
+        "p_perm": 0.028971028971028972,
+        "q_mw_bh": 0.18741258741258743,
+        "p_cov": 0.06468302370963894,
+        "p_S4_infiltrado": 0.07274759556980183
+      },
+      {
+        "contraste_id": "GSE131835_VAT|CWL_vs_CONTROL",
+        "codigo": "S12_infiltrado_imune",
+        "assinatura": "Infiltrado imune",
+        "diff_mean": 1.0017031058900754,
+        "p_mw": 0.037917637917637914,
+        "p_perm": 0.02197802197802198,
+        "q_mw_bh": 0.37228226319135405,
+        "p_cov": 0.11816439896189758,
+        "p_S4_infiltrado": NaN
+      },
+      {
+        "contraste_id": "GSE131835_VAT|CWS_vs_CONTROL",
+        "codigo": "S05_lipolise",
+        "assinatura": "Lipolise",
+        "diff_mean": -1.2340120557790937,
+        "p_mw": 0.0003108003108003108,
+        "p_perm": 0.000999000999000999,
+        "q_mw_bh": 0.016783216783216783,
+        "p_cov": 2.2276737907265664e-05,
+        "p_S4_infiltrado": 1.3907531454173266e-06
+      },
+      {
+        "contraste_id": "GSE131835_VAT|CWS_vs_CONTROL",
+        "codigo": "S06_beta_adrenergico",
+        "assinatura": "Beta-adrenergico / simpatico",
+        "diff_mean": -0.9906458855457763,
+        "p_mw": 0.005905205905205905,
+        "p_perm": 0.012987012987012988,
+        "q_mw_bh": 0.15944055944055943,
+        "p_cov": 0.06719420984501213,
+        "p_S4_infiltrado": 0.019782592167184292
+      },
+      {
+        "contraste_id": "GSE131835_VAT|CWS_vs_CONTROL",
+        "codigo": "S07_browning_termogenese",
+        "assinatura": "Browning / termogenese",
+        "diff_mean": -0.6796001340549125,
+        "p_mw": 0.028904428904428903,
+        "p_perm": 0.01998001998001998,
+        "q_mw_bh": 0.31216783216783217,
+        "p_cov": 0.10921920930777079,
+        "p_S4_infiltrado": 0.21164046536712747
+      },
+      {
+        "contraste_id": "GSE131835_VAT|CWS_vs_CONTROL",
+        "codigo": "S09_citocinas_quimiocinas",
+        "assinatura": "Citocinas / quimiocinas",
+        "diff_mean": -0.5726998254016047,
+        "p_mw": 0.020512820512820513,
+        "p_perm": 0.02197802197802198,
+        "q_mw_bh": 0.24615384615384617,
+        "p_cov": 0.03724310416879526,
+        "p_S4_infiltrado": 0.0017591883143797586
+      }
+    ],
+    "vat_vs_sat_significativas_q005": [
+      {
+        "codigo": "S03_activina_smad_bmp",
+        "assinatura": "Activina/miostatina-SMAD2/3 vs BMP-SMAD1/5/8",
+        "diff_VAT_minus_SAT_mean": -0.30787568049334785,
+        "p_wilcoxon": 0.0016598701477050781,
+        "q_wilcoxon": 0.0038730303446451826
+      },
+      {
+        "codigo": "S04_jak_stat3_nfkb",
+        "assinatura": "Inflamacao JAK-STAT3 / NF-kB",
+        "diff_VAT_minus_SAT_mean": 0.42343281685903106,
+        "p_wilcoxon": 0.01787281036376953,
+        "q_wilcoxon": 0.03127741813659668
+      },
+      {
+        "codigo": "S05_lipolise",
+        "assinatura": "Lipolise",
+        "diff_VAT_minus_SAT_mean": -0.6853642152981428,
+        "p_wilcoxon": 0.0014584064483642578,
+        "q_wilcoxon": 0.0038730303446451826
+      },
+      {
+        "codigo": "S07_browning_termogenese",
+        "assinatura": "Browning / termogenese",
+        "diff_VAT_minus_SAT_mean": 0.5268401208465451,
+        "p_wilcoxon": 0.00034928321838378906,
+        "q_wilcoxon": 0.0016299883524576824
+      },
+      {
+        "codigo": "S08_mediadores_pro_lipoliticos",
+        "assinatura": "Mediadores pro-lipoliticos",
+        "diff_VAT_minus_SAT_mean": 0.4382505524467014,
+        "p_wilcoxon": 0.003874063491821289,
+        "q_wilcoxon": 0.007748126983642578
+      },
+      {
+        "codigo": "S09_citocinas_quimiocinas",
+        "assinatura": "Citocinas / quimiocinas",
+        "diff_VAT_minus_SAT_mean": 0.3423864020365885,
+        "p_wilcoxon": 0.0012786388397216797,
+        "q_wilcoxon": 0.0038730303446451826
+      },
+      {
+        "codigo": "S12_infiltrado_imune",
+        "assinatura": "Infiltrado imune",
+        "diff_VAT_minus_SAT_mean": 0.9019093863981105,
+        "p_wilcoxon": 4.935264587402344e-05,
+        "q_wilcoxon": 0.00034546852111816406
+      },
+      {
+        "codigo": "S14_complemento",
+        "assinatura": "Complemento",
+        "diff_VAT_minus_SAT_mean": 1.0334411469980191,
+        "p_wilcoxon": 4.76837158203125e-07,
+        "q_wilcoxon": 6.67572021484375e-06
+      }
+    ],
+    "interacao_deposito_p005": []
+  },
+  "modulo4": {
+    "H1": {
+      "veredito": "SUPORTE_EXPLORATORIO_H1",
+      "controle_positivo_VAT_vs_SAT_aprovado": true,
+      "n_genes_detectaveis_q010_ef05_SAT_CWL_vs_CWS": 0,
+      "n_genes_detectaveis_q010_ef05_VAT_CWL_vs_CWS": 0,
+      "n_assinaturas_nominais_p005_CWL_vs_CWS": 1,
+      "assinaturas_suporte_H1": [
+        {
+          "deposito": "VAT",
+          "codigo": "S09_citocinas_quimiocinas",
+          "assinatura": "Citocinas / quimiocinas",
+          "diff_CWL_vs_CWS": 0.6772697973483364,
+          "p_mw": 0.0021756021756021756,
+          "p_perm": 0.001998001998001998,
+          "p_S1": 0.002664002664002664,
+          "p_S2": 0.004662004662004662,
+          "p_cov_idade_sexo": 0.023151485260961554,
+          "p_S4_infiltrado": 0.007479584981497765
+        }
+      ],
+      "assinaturas_suporte_H1_R1_CWS_vs_CONTROL": [
+        {
+          "deposito": "VAT",
+          "codigo": "S05_lipolise",
+          "assinatura": "Lipolise",
+          "diff_CWS_vs_CONTROL": -1.2340120557790937,
+          "p_mw_CWS_vs_CONTROL": 0.0003108003108003108,
+          "diff_CWL_vs_CONTROL": -1.4944214801531142,
+          "p_mw_CWL_vs_CONTROL": 0.0001554001554001554
+        },
+        {
+          "deposito": "VAT",
+          "codigo": "S06_beta_adrenergico",
+          "assinatura": "Beta-adrenergico / simpatico",
+          "diff_CWS_vs_CONTROL": -0.9906458855457763,
+          "p_mw_CWS_vs_CONTROL": 0.005905205905205905,
+          "diff_CWL_vs_CONTROL": -0.7034086698328147,
+          "p_mw_CWL_vs_CONTROL": 0.04988344988344988
+        },
+        {
+          "deposito": "VAT",
+          "codigo": "S07_browning_termogenese",
+          "assinatura": "Browning / termogenese",
+          "diff_CWS_vs_CONTROL": -0.6796001340549125,
+          "p_mw_CWS_vs_CONTROL": 0.028904428904428903,
+          "diff_CWL_vs_CONTROL": -0.7303072401194779,
+          "p_mw_CWL_vs_CONTROL": 0.010411810411810413
+        }
+      ],
+      "interacoes_deposito_p005": []
+    },
+    "H2": {
+      "veredito": "REFUTACAO_EXPLORATORIA_H2",
+      "n_genes_compartilhados": 12653,
+      "rho_spearman_t_mod": 0.12081012329037616,
+      "p_assintotico_t_mod": 2.379103757621397e-42,
+      "p_perm_doador_1000x": 0.7912087912087912,
+      "rho_t_mod_ajustado_sexo": 0.11927546744323847,
+      "p_t_mod_ajustado_sexo": 2.5637898270405794e-41,
+      "n_assinaturas_neuroimunes_concordantes": 0,
+      "assinaturas_neuroimunes_concordantes": [],
+      "alguma_neuroimune_correlacionada_em_PDAC": true,
+      "correlacoes_pareadas_neuroimunes": [
+        {
+          "codigo": "S04_jak_stat3_nfkb",
+          "eh_neuroimune_H2": true,
+          "n_pareados_todos": 33,
+          "rho_todos": 0.5621657754010696,
+          "p_todos": 0.000662102727328623,
+          "n_pareados_PDAC": 23,
+          "rho_PDAC": 0.5731225296442688,
+          "p_PDAC": 0.004254147239571482,
+          "p_perm_PDAC": 0.004995004995004995
+        },
+        {
+          "codigo": "S09_citocinas_quimiocinas",
+          "eh_neuroimune_H2": true,
+          "n_pareados_todos": 33,
+          "rho_todos": 0.6300133689839572,
+          "p_todos": 8.532223701033983e-05,
+          "n_pareados_PDAC": 23,
+          "rho_PDAC": 0.7094861660079053,
+          "p_PDAC": 0.00014995991568994953,
+          "p_perm_PDAC": 0.000999000999000999
+        },
+        {
+          "codigo": "S12_infiltrado_imune",
+          "eh_neuroimune_H2": true,
+          "n_pareados_todos": 33,
+          "rho_todos": 0.18482620320855617,
+          "p_todos": 0.3031452156624843,
+          "n_pareados_PDAC": 23,
+          "rho_PDAC": 0.2272727272727273,
+          "p_PDAC": 0.29699219432941915,
+          "p_perm_PDAC": 0.2967032967032967
+        },
+        {
+          "codigo": "S14_complemento",
+          "eh_neuroimune_H2": true,
+          "n_pareados_todos": 33,
+          "rho_todos": 0.35695187165775405,
+          "p_todos": 0.04143040936351927,
+          "n_pareados_PDAC": 23,
+          "rho_PDAC": 0.43478260869565216,
+          "p_PDAC": 0.03814605716443823,
+          "p_perm_PDAC": 0.04695304695304695
+        }
+      ]
+    },
+    "H3": {
+      "veredito": "REFUTACAO_EXPLORATORIA_H3",
+      "n_genes_comuns_SAT": 10246,
+      "rho_CWL_vs_CWS": 0.08580645629044849,
+      "p_assintotico_CWL_vs_CWS": 3.3031940678651953e-18,
+      "p_perm_1000x_CWL_vs_CWS": 0.37462537462537465,
+      "rho_rival_CWS_vs_CONTROL": -0.035043809813991314,
+      "p_assintotico_rival_CWS_vs_CONTROL": 0.00038834530431649936,
+      "p_perm_1000x_rival_CWS_vs_CONTROL": 0.6953046953046953,
+      "diff_rho_main_minus_rival": 0.1208502661044398,
+      "p_perm_diff_main_minus_rival": 0.4405594405594406,
+      "rho_aux_CWL_vs_CONTROL": 0.05738521723386933,
+      "p_assintotico_CWL_vs_CONTROL": 6.145182928542073e-09,
+      "n_genes_q010_qualquer_estudo": 3372,
+      "prop_concordancia_sinal_q010": 0.5548635824436536,
+      "sensibilidades": {
+        "GSE131835_VAT_CWL_vs_CWS": {
+          "rho": 0.0697649029773777,
+          "p": 1.5545638212028973e-12
+        },
+        "S1_sem_perfil_ambiguo": {
+          "rho": 0.08167454385755972,
+          "p": 1.2304007944900335e-16
+        },
+        "S2_sem_doador_peso88_115": {
+          "rho": 0.06738553396451744,
+          "p": 8.618870712644865e-12
+        },
+        "GSE133979_ajustado_sexo": {
+          "rho": 0.08648885788634501,
+          "p": 1.786832683720734e-18
+        },
+        "ablacao_sem_infiltrado_imune": {
+          "rho": 0.0859413827082684,
+          "p": 2.9707051657902736e-18
+        }
+      },
+      "n_candidatos_tabela": 274,
+      "n_candidatos_convergentes_SAT": 936,
+      "n_candidatos_no_painel_assinaturas": 2,
+      "genes_descritivos_assinaturas": [
+        {
+          "gene": "PNPLA2",
+          "GSE133979_SAT_ef": -0.0176,
+          "GSE133979_SAT_p": 0.8935232284469843,
+          "GSE133979_SAT_q": 0.9389502662591981,
+          "GSE131835_SAT_CWL_CWS_ef": -0.1268,
+          "GSE131835_SAT_CWL_CWS_p": 0.3370524110448776,
+          "GSE131835_SAT_CWL_CWS_q": 0.9167284144222797,
+          "GSE131835_SAT_CWS_CTRL_ef": 0.077,
+          "GSE131835_SAT_CWS_CTRL_p": 0.5572718912056341,
+          "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+          "GSE131835_VAT_CWL_CWS_ef": -0.1937,
+          "GSE131835_VAT_CWL_CWS_p": 0.08798765957813903,
+          "GSE131835_VAT_CWL_CWS_q": 0.7522067613708016
+        },
+        {
+          "gene": "LIPE",
+          "GSE133979_SAT_ef": -0.2294,
+          "GSE133979_SAT_p": 0.20785452020153583,
+          "GSE133979_SAT_q": 0.3558809055261208,
+          "GSE131835_SAT_CWL_CWS_ef": -0.1496,
+          "GSE131835_SAT_CWL_CWS_p": 0.18339904108625688,
+          "GSE131835_SAT_CWL_CWS_q": 0.892740051161396,
+          "GSE131835_SAT_CWS_CTRL_ef": 0.1244,
+          "GSE131835_SAT_CWS_CTRL_p": 0.26632674784730265,
+          "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+          "GSE131835_VAT_CWL_CWS_ef": -0.2113,
+          "GSE131835_VAT_CWL_CWS_p": 0.058725114009387396,
+          "GSE131835_VAT_CWL_CWS_q": 0.7485134180653986
+        },
+        {
+          "gene": "MGLL",
+          "GSE133979_SAT_ef": -0.2867,
+          "GSE133979_SAT_p": 0.1227838629502364,
+          "GSE133979_SAT_q": 0.250439110801706,
+          "GSE131835_SAT_CWL_CWS_ef": -0.0251,
+          "GSE131835_SAT_CWL_CWS_p": 0.8159661859884927,
+          "GSE131835_SAT_CWL_CWS_q": 0.9874302766764,
+          "GSE131835_SAT_CWS_CTRL_ef": -0.0216,
+          "GSE131835_SAT_CWS_CTRL_p": 0.8414483940154227,
+          "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+          "GSE131835_VAT_CWL_CWS_ef": -0.1081,
+          "GSE131835_VAT_CWL_CWS_p": 0.3697537362103964,
+          "GSE131835_VAT_CWL_CWS_q": 0.860825179549075
+        },
+        {
+          "gene": "ABHD5",
+          "GSE133979_SAT_ef": 0.281,
+          "GSE133979_SAT_p": 0.23439544043913105,
+          "GSE133979_SAT_q": 0.3867045430966646,
+          "GSE131835_SAT_CWL_CWS_ef": 0.0672,
+          "GSE131835_SAT_CWL_CWS_p": 0.5389825078523102,
+          "GSE131835_SAT_CWL_CWS_q": 0.9517121480730717,
+          "GSE131835_SAT_CWS_CTRL_ef": 0.0694,
+          "GSE131835_SAT_CWS_CTRL_p": 0.5259899604440632,
+          "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+          "GSE131835_VAT_CWL_CWS_ef": 0.1048,
+          "GSE131835_VAT_CWL_CWS_p": 0.29807835324660725,
+          "GSE131835_VAT_CWL_CWS_q": 0.8377983869223004
+        },
+        {
+          "gene": "PLIN1",
+          "GSE133979_SAT_ef": -0.0298,
+          "GSE133979_SAT_p": 0.8495344162965472,
+          "GSE133979_SAT_q": 0.9096466400295173,
+          "GSE131835_SAT_CWL_CWS_ef": -0.1001,
+          "GSE131835_SAT_CWL_CWS_p": 0.2171843152802877,
+          "GSE131835_SAT_CWL_CWS_q": 0.8975381590847641,
+          "GSE131835_SAT_CWS_CTRL_ef": 0.0151,
+          "GSE131835_SAT_CWS_CTRL_p": 0.8498493273981647,
+          "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+          "GSE131835_VAT_CWL_CWS_ef": -0.0776,
+          "GSE131835_VAT_CWL_CWS_p": 0.48385564348121585,
+          "GSE131835_VAT_CWL_CWS_q": 0.8957469101113097
+        },
+        {
+          "gene": "CCL2",
+          "GSE133979_SAT_ef": -0.4159,
+          "GSE133979_SAT_p": 0.24043217515942353,
+          "GSE133979_SAT_q": 0.39414509994384545,
+          "GSE131835_SAT_CWL_CWS_ef": 0.1093,
+          "GSE131835_SAT_CWL_CWS_p": 0.6413933567775448,
+          "GSE131835_SAT_CWL_CWS_q": 0.969021596573825,
+          "GSE131835_SAT_CWS_CTRL_ef": 0.2486,
+          "GSE131835_SAT_CWS_CTRL_p": 0.29383435126818547,
+          "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+          "GSE131835_VAT_CWL_CWS_ef": 0.5825,
+          "GSE131835_VAT_CWL_CWS_p": 0.009942158877622896,
+          "GSE131835_VAT_CWL_CWS_q": 0.7359392060183665
+        },
+        {
+          "gene": "CD68",
+          "GSE133979_SAT_ef": -0.5919,
+          "GSE133979_SAT_p": 0.03203079927560492,
+          "GSE133979_SAT_q": 0.09816086349703426,
+          "GSE131835_SAT_CWL_CWS_ef": NaN,
+          "GSE131835_SAT_CWL_CWS_p": NaN,
+          "GSE131835_SAT_CWL_CWS_q": NaN,
+          "GSE131835_SAT_CWS_CTRL_ef": NaN,
+          "GSE131835_SAT_CWS_CTRL_p": NaN,
+          "GSE131835_SAT_CWS_CTRL_q": NaN,
+          "GSE131835_VAT_CWL_CWS_ef": NaN,
+          "GSE131835_VAT_CWL_CWS_p": NaN,
+          "GSE131835_VAT_CWL_CWS_q": NaN
+        },
+        {
+          "gene": "PPP1R8",
+          "GSE133979_SAT_ef": 0.1621,
+          "GSE133979_SAT_p": 0.05598636579517455,
+          "GSE133979_SAT_q": 0.1443611685345811,
+          "GSE131835_SAT_CWL_CWS_ef": -0.0053,
+          "GSE131835_SAT_CWL_CWS_p": 0.9161892518676986,
+          "GSE131835_SAT_CWL_CWS_q": 0.9945378906000928,
+          "GSE131835_SAT_CWS_CTRL_ef": -0.0377,
+          "GSE131835_SAT_CWS_CTRL_p": 0.4585292764962851,
+          "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+          "GSE131835_VAT_CWL_CWS_ef": 0.1131,
+          "GSE131835_VAT_CWL_CWS_p": 0.05355317262193181,
+          "GSE131835_VAT_CWL_CWS_q": 0.7359392060183665
+        },
+        {
+          "gene": "AEN",
+          "GSE133979_SAT_ef": -0.1797,
+          "GSE133979_SAT_p": 0.3030030196076957,
+          "GSE133979_SAT_q": 0.4620393357467379,
+          "GSE131835_SAT_CWL_CWS_ef": -0.0947,
+          "GSE131835_SAT_CWL_CWS_p": 0.17628143834592286,
+          "GSE131835_SAT_CWL_CWS_q": 0.8881105332642001,
+          "GSE131835_SAT_CWS_CTRL_ef": 0.0453,
+          "GSE131835_SAT_CWS_CTRL_p": 0.5115601459034761,
+          "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+          "GSE131835_VAT_CWL_CWS_ef": -0.0133,
+          "GSE131835_VAT_CWL_CWS_p": 0.7569992802981873,
+          "GSE131835_VAT_CWL_CWS_q": 0.9576375844468183
+        },
+        {
+          "gene": "IL15",
+          "GSE133979_SAT_ef": -0.0204,
+          "GSE133979_SAT_p": 0.8816031510447964,
+          "GSE133979_SAT_q": 0.931238418468595,
+          "GSE131835_SAT_CWL_CWS_ef": 0.0611,
+          "GSE131835_SAT_CWL_CWS_p": 0.22917554256334807,
+          "GSE131835_SAT_CWL_CWS_q": 0.8975381590847641,
+          "GSE131835_SAT_CWS_CTRL_ef": -0.0027,
+          "GSE131835_SAT_CWS_CTRL_p": 0.9576037532333468,
+          "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+          "GSE131835_VAT_CWL_CWS_ef": 0.0375,
+          "GSE131835_VAT_CWL_CWS_p": 0.42910345480746964,
+          "GSE131835_VAT_CWL_CWS_q": 0.8769042524072063
+        },
+        {
+          "gene": "PTH1R",
+          "GSE133979_SAT_ef": -0.2253,
+          "GSE133979_SAT_p": 0.04626950619807832,
+          "GSE133979_SAT_q": 0.12616112927857942,
+          "GSE131835_SAT_CWL_CWS_ef": -0.0019,
+          "GSE131835_SAT_CWL_CWS_p": 0.9829093493477619,
+          "GSE131835_SAT_CWL_CWS_q": 0.9999923834988446,
+          "GSE131835_SAT_CWS_CTRL_ef": -0.0169,
+          "GSE131835_SAT_CWS_CTRL_p": 0.8506465246158982,
+          "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+          "GSE131835_VAT_CWL_CWS_ef": 0.0074,
+          "GSE131835_VAT_CWL_CWS_p": 0.9218697733077462,
+          "GSE131835_VAT_CWL_CWS_q": 0.9890008081150956
+        },
+        {
+          "gene": "LPL",
+          "GSE133979_SAT_ef": -0.106,
+          "GSE133979_SAT_p": 0.5315429569037327,
+          "GSE133979_SAT_q": 0.6743814121990742,
+          "GSE131835_SAT_CWL_CWS_ef": -0.1414,
+          "GSE131835_SAT_CWL_CWS_p": 0.23237755680686728,
+          "GSE131835_SAT_CWL_CWS_q": 0.8975381590847641,
+          "GSE131835_SAT_CWS_CTRL_ef": 0.2242,
+          "GSE131835_SAT_CWS_CTRL_p": 0.06362661532376905,
+          "GSE131835_SAT_CWS_CTRL_q": 0.999730919549214,
+          "GSE131835_VAT_CWL_CWS_ef": -0.1149,
+          "GSE131835_VAT_CWL_CWS_p": 0.30424052377807353,
+          "GSE131835_VAT_CWL_CWS_q": 0.8378930128516564
+        }
+      ]
+    }
+  }
+}
